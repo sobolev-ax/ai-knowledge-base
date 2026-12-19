@@ -36,3 +36,9 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Project workflow
+
+- This is a single-package Next.js app; the App Router entrypoints and shared styles live in `app/` (`app/page.tsx`, `app/layout.tsx`, `app/globals.css`).
+- Use npm (the repository has `package-lock.json`). Available checks: `npm run lint`, `npx tsc --noEmit`, and `npm run build`. There is no test script configured.
+- Before changing Next.js APIs or conventions, read the relevant installed guide under `node_modules/next/dist/docs/`; this project uses Next.js 16 with `cacheComponents` and `partialPrefetching` enabled in `next.config.ts`.
