@@ -2,7 +2,50 @@
 
 exports[`CardHello > matches its markup and styles snapshot 1`] = `
 {
-  "html": "<main class="sc-dlnkXd eAUzWY"><section class="sc-hKFvXS icczgz"><p class="sc-eCAnMj kMrRHo">Библиотека интерфейсов</p><h1 class="sc-jSFhCs qFTCZ">Подберите стиль кнопки для своего проекта.</h1><p class="sc-gKzZqJ bgjvUw">На отдельной странице собраны варианты кнопки — от лаконичной обводки до выразительного акцентного стиля.</p><div class="sc-iCoImS crthpN"><form action="/button"><button type="submit" class="sc-bdnzsD ifpgKV">Посмотреть все дизайны<span aria-hidden="true"> ↗</span></button></form></div></section></main>",
+  "markup": <DocumentFragment>
+    <main
+      class="sc-dlnkXd eAUzWY"
+    >
+      <section
+        class="sc-hKFvXS icczgz"
+      >
+        <p
+          class="sc-eCAnMj kMrRHo"
+        >
+          Библиотека интерфейсов
+        </p>
+        <h1
+          class="sc-jSFhCs qFTCZ"
+        >
+          Подберите стиль кнопки для своего проекта.
+        </h1>
+        <p
+          class="sc-gKzZqJ bgjvUw"
+        >
+          На отдельной странице собраны варианты кнопки — от лаконичной обводки до выразительного акцентного стиля.
+        </p>
+        <div
+          class="sc-iCoImS crthpN"
+        >
+          <form
+            action="/button"
+          >
+            <button
+              class="sc-bdnzsD ifpgKV"
+              type="submit"
+            >
+              Посмотреть все дизайны
+              <span
+                aria-hidden="true"
+              >
+                 ↗
+              </span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/

@@ -2,7 +2,13 @@
 
 exports[`Button snapshots > renders the danger variant 1`] = `
 {
-  "html": "<button class="sc-bdnzsD kTZrCA">Continue</button>",
+  "markup": <DocumentFragment>
+    <button
+      class="sc-bdnzsD kTZrCA"
+    >
+      Continue
+    </button>
+  </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.kTZrCA{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#dc2626;color:#ffffff;}/*!sc*/
 .kTZrCA:not(:disabled):hover{background:#b91c1c;}/*!sc*/
 .kTZrCA:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
@@ -14,7 +20,19 @@ data-styled.g1[id="sc-bdnzsD"]{content:"kTZrCA,"}/*!sc*/
 
 exports[`Button snapshots > renders the loading state 1`] = `
 {
-  "html": "<button disabled="" aria-busy="true" class="sc-bdnzsD ifpgKV"><span aria-hidden="true" class="sc-gtstiM bYtHMz"></span>Saving</button>",
+  "markup": <DocumentFragment>
+    <button
+      aria-busy="true"
+      class="sc-bdnzsD ifpgKV"
+      disabled=""
+    >
+      <span
+        aria-hidden="true"
+        class="sc-gtstiM bYtHMz"
+      />
+      Saving
+    </button>
+  </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
@@ -31,7 +49,13 @@ data-styled.g3[id="sc-gtstiM"]{content:"bYtHMz,"}/*!sc*/
 
 exports[`Button snapshots > renders the primary variant 1`] = `
 {
-  "html": "<button class="sc-bdnzsD ifpgKV">Continue</button>",
+  "markup": <DocumentFragment>
+    <button
+      class="sc-bdnzsD ifpgKV"
+    >
+      Continue
+    </button>
+  </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
@@ -43,7 +67,13 @@ data-styled.g1[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
 
 exports[`Button snapshots > renders the secondary variant 1`] = `
 {
-  "html": "<button class="sc-bdnzsD sSsRc">Continue</button>",
+  "markup": <DocumentFragment>
+    <button
+      class="sc-bdnzsD sSsRc"
+    >
+      Continue
+    </button>
+  </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.sSsRc{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;border-color:#c9cec7;background:#ffffff;color:#20231f;}/*!sc*/
 .sSsRc:not(:disabled):hover{background:#f5f7f4;}/*!sc*/
 .sSsRc:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/

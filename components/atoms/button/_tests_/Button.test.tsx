@@ -1,23 +1,7 @@
 import { render, screen } from "@testing-library/react";
-import type { ReactElement } from "react";
-import { renderToStaticMarkup } from "react-dom/server";
-import { ServerStyleSheet } from "styled-components";
 import { describe, expect, it } from "vitest";
+import { renderWithStyles } from "../../../../tests/utils/renderWithStyles";
 import { Button, type ButtonVariant } from "../Button";
-
-function renderWithStyles(element: ReactElement) {
-  const sheet = new ServerStyleSheet();
-
-  try {
-    const html = renderToStaticMarkup(sheet.collectStyles(element));
-    return {
-      html,
-      styles: sheet.getStyleTags(),
-    };
-  } finally {
-    sheet.seal();
-  }
-}
 
 describe("Button snapshots", () => {
   it.each<ButtonVariant>(["primary", "secondary", "danger"])(

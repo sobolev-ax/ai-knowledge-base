@@ -1,26 +1,11 @@
 import { render, screen } from "@testing-library/react";
-import { renderToStaticMarkup } from "react-dom/server";
-import { ServerStyleSheet } from "styled-components";
 import { describe, expect, it } from "vitest";
+import { renderWithStyles } from "../../../../tests/utils/renderWithStyles";
 import { CardHello } from "../CardHello";
-
-function renderWithStyles() {
-  const sheet = new ServerStyleSheet();
-
-  try {
-    const html = renderToStaticMarkup(sheet.collectStyles(<CardHello />));
-    return {
-      html,
-      styles: sheet.getStyleTags(),
-    };
-  } finally {
-    sheet.seal();
-  }
-}
 
 describe("CardHello", () => {
   it("matches its markup and styles snapshot", () => {
-    expect(renderWithStyles()).toMatchSnapshot();
+    expect(renderWithStyles(<CardHello />)).toMatchSnapshot();
   });
 
   it("renders its message and a button linking to the button gallery", () => {
