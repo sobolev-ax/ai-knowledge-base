@@ -3,67 +3,34 @@
 exports[`CardHello > matches its markup and styles snapshot 1`] = `
 {
   "markup": <DocumentFragment>
-    <main
-      class="sc-dlnkXd eAUzWY"
+    <section
+      aria-labelledby="hello-title"
+      class="sc-dlnkXd eYQwZq"
     >
-      <section
-        class="sc-hKFvXS icczgz"
+      <h1
+        class="sc-hKFvXS cwUEUS"
+        id="hello-title"
       >
-        <p
-          class="sc-eCAnMj kMrRHo"
-        >
-          Библиотека интерфейсов
-        </p>
-        <h1
-          class="sc-jSFhCs qFTCZ"
-        >
-          Подберите стиль кнопки для своего проекта.
-        </h1>
-        <p
-          class="sc-gKzZqJ bgjvUw"
-        >
-          На отдельной странице собраны варианты кнопки — от лаконичной обводки до выразительного акцентного стиля.
-        </p>
-        <div
-          class="sc-iCoImS crthpN"
-        >
-          <form
-            action="/button"
-          >
-            <button
-              class="sc-bdnzsD ifpgKV"
-              type="submit"
-            >
-              Посмотреть все дизайны
-              <span
-                aria-hidden="true"
-              >
-                 ↗
-              </span>
-            </button>
-          </form>
-        </div>
-      </section>
-    </main>
+        Hello
+      </h1>
+      <button
+        class="sc-bdnzsD ifpgKV"
+        type="button"
+      >
+        Ответить
+      </button>
+    </section>
   </DocumentFragment>,
   "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
 .ifpgKV:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
 data-styled.g1[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
-.eAUzWY{display:flex;flex:1;align-items:center;justify-content:center;padding:5rem 1.5rem;background:#f7f6f2;color:#20231f;}/*!sc*/
-data-styled.g4[id="sc-dlnkXd"]{content:"eAUzWY,"}/*!sc*/
-.icczgz{width:100%;max-width:48rem;padding:2rem;border:1px solid #e7e5dc;border-radius:2rem;background:#ffffff;box-shadow:0 1px 2px rgb(32 35 31 / 5%);}/*!sc*/
-@media (min-width: 640px){.icczgz{padding:3.5rem;}}/*!sc*/
-data-styled.g5[id="sc-hKFvXS"]{content:"icczgz,"}/*!sc*/
-.kMrRHo{margin:0 0 1rem;color:#777a6e;font-size:0.875rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;}/*!sc*/
-data-styled.g6[id="sc-eCAnMj"]{content:"kMrRHo,"}/*!sc*/
-.qFTCZ{max-width:42rem;margin:0;font-size:clamp(2.5rem, 6vw, 3.75rem);font-weight:600;letter-spacing:-0.025em;line-height:1.25;}/*!sc*/
-data-styled.g7[id="sc-jSFhCs"]{content:"qFTCZ,"}/*!sc*/
-.bgjvUw{max-width:32rem;margin:1.5rem 0 0;color:#66695f;font-size:1.125rem;line-height:1.75;}/*!sc*/
-data-styled.g8[id="sc-gKzZqJ"]{content:"bgjvUw,"}/*!sc*/
-.crthpN{margin-top:2.25rem;}/*!sc*/
-data-styled.g9[id="sc-iCoImS"]{content:"crthpN,"}/*!sc*/
+.eYQwZq{display:grid;justify-items:start;gap:1.5rem;width:100%;max-width:32rem;padding:2rem;border:1px solid #e7e5dc;border-radius:1.5rem;background:#ffffff;box-shadow:0 1px 2px rgb(32 35 31 / 5%);}/*!sc*/
+@media (min-width: 640px){.eYQwZq{padding:3rem;}}/*!sc*/
+data-styled.g4[id="sc-dlnkXd"]{content:"eYQwZq,"}/*!sc*/
+.cwUEUS{margin:0;font-size:clamp(2.5rem, 6vw, 3.75rem);font-weight:600;letter-spacing:-0.025em;line-height:1.25;}/*!sc*/
+data-styled.g5[id="sc-hKFvXS"]{content:"cwUEUS,"}/*!sc*/
 </style>",
 }
 `;
