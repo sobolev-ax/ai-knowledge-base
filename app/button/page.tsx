@@ -16,14 +16,12 @@ const designs = [
   {
     name: "03 — Мягкая",
     description: "Нежный цветовой акцент без лишнего контраста.",
-    className:
-      "bg-[#e7efe7] text-[#263d32] hover:bg-[#d9e7da]",
+    className: "bg-[#e7efe7] text-[#263d32] hover:bg-[#d9e7da]",
   },
   {
     name: "04 — Тёмная",
     description: "Компактная графичная кнопка с чётким контрастом.",
-    className:
-      "rounded-xl bg-[#20231f] text-white hover:bg-[#3b4039]",
+    className: "rounded-xl bg-[#20231f] text-white hover:bg-[#3b4039]",
   },
   {
     name: "05 — Текстовая",
@@ -57,8 +55,8 @@ export default function ButtonGallery() {
             Дизайны кнопок
           </h1>
           <p className="mt-4 text-lg leading-8 text-[#66695f]">
-            Шесть визуальных направлений для одного и того же действия.
-            Наведите курсор или перейдите к кнопке с клавиатуры, чтобы увидеть
+            Шесть визуальных направлений для одного и того же действия. Наведите
+            курсор или перейдите к кнопке с клавиатуры, чтобы увидеть
             интерактивное состояние.
           </p>
         </header>

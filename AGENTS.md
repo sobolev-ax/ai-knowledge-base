@@ -40,7 +40,7 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 ## Project workflow
 
 - This is a single-package Next.js app; the App Router entrypoints and shared styles live in `app/` (`app/page.tsx`, `app/layout.tsx`, `app/globals.css`).
-- Use npm (the repository has `package-lock.json`). Available checks: `npm run lint`, `npx tsc --noEmit`, and `npm run build`. There is no test script configured.
+- Use npm (the repository has `package-lock.json`). `npm run check` runs lint, TypeScript, Prettier validation, and tests; use `npm run format` to apply formatting. `npm run build` checks the production build.
 - Before changing Next.js APIs or conventions, read the relevant installed guide under `node_modules/next/dist/docs/`; this project uses Next.js 16 with `cacheComponents` and `partialPrefetching` enabled in `next.config.ts`.
 - After changes that may affect the production bundle, run `npm run build:stats`. It runs a production build, measures the total size of `.next` and its `static`, `server`, `cache`, and `other` parts, and compares them with the previous recorded build.
 - Build statistics are stored in `.build-stats/history.jsonl` and should be committed to Git so build sizes can be compared across changes. Entries record the timestamp, commit, branch, unstaged tracked/untracked file paths captured before the build, and total/component sizes in KB only; they do not record the user's name.

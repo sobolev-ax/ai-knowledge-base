@@ -14,9 +14,7 @@ describe("Button snapshots", () => {
   );
 
   it("renders the loading state", () => {
-    expect(
-      renderWithStyles(<Button loading>Saving</Button>),
-    ).toMatchSnapshot();
+    expect(renderWithStyles(<Button loading>Saving</Button>)).toMatchSnapshot();
   });
 });
 

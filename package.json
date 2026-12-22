@@ -3,13 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "prepare": "husky",
     "dev": "next dev",
     "build": "next build",
     "build:stats": "node scripts/build-stats.mjs",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint app components tests eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json",
+    "format:check": "prettier --check \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "check": "npm run lint && npm run typecheck && npm run format:check && npm run test"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -27,7 +32,9 @@
     "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "husky": "^9.1.7",
     "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "vitest": "^5.1.2"
