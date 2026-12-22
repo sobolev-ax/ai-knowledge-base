@@ -8,6 +8,20 @@ is included there as a commented-out example alternative and can be removed or
 enabled as needed. This records the project's OpenCode setup, not a verified
 history of which models were used to create its code.
 
+### Project agents
+
+- **`project-analyst`** — a read-only, general project-metrics analyst. Its first
+  function is build-size trend analysis; more metrics and instructions can be
+  added over time. Use `/project-analyst/hello` for a brief introduction and
+  list of available commands.
+- **`/project-analyst/hello`** — briefly introduces the project analyst and
+  lists its available commands.
+- **`/project-analyst/build-trend [period]`** — reports build-size changes.
+  Examples: `/project-analyst/build-trend 90d`,
+  `/project-analyst/build-trend 1y`, or
+  `/project-analyst/build-trend 2026-09-20..2026-12-19`. With no period, it uses
+  the latest year available. The agent can only read `.build-stats/`.
+
 ## Getting Started
 
 First, run the development server:
