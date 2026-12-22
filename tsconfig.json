@@ -21,11 +21,9 @@
     "paths": {
       "@/*": ["./*"],
       "@atoms": ["./components/atoms/index.ts"],
-      "@atoms/*": ["./components/atoms/*"],
       "@constants": ["./components/_libs_/constants/index.ts"],
-      "@constants/*": ["./components/_libs_/constants/*"],
-      "@tests": ["./tests/index.ts"],
-      "@tests/*": ["./tests/*"]
+      "@molecules": ["./components/molecules/index.ts"],
+      "@tests": ["./tests/index.ts"]
     }
   },
   "include": [

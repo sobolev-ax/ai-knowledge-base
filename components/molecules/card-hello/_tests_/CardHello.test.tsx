@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { renderWithStyles } from "@tests";
-import { CardHello } from "../CardHello";
+import { CardHello } from "@molecules";
 
 describe("CardHello", () => {
   it("matches its markup and styles snapshot", () => {

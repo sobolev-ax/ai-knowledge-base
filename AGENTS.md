@@ -37,11 +37,11 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 
 <!-- END:nextjs-agent-feedback -->
 
-## Project workflow
+## Project
 
-- This is a single-package Next.js app; the App Router entrypoints and shared styles live in `app/` (`app/page.tsx`, `app/layout.tsx`, `app/globals.css`).
-- Use npm (the repository has `package-lock.json`). `npm run check` runs lint, TypeScript, Prettier validation, and tests; use `npm run format` to apply formatting. `npm run build` checks the production build.
-- Before changing Next.js APIs or conventions, read the relevant installed guide under `node_modules/next/dist/docs/`; this project uses Next.js 16 with `cacheComponents` and `partialPrefetching` enabled in `next.config.ts`.
-- After changes that may affect the production bundle, run `npm run build:stats`. It runs a production build, measures the total size of `.next` and its `static`, `server`, `cache`, and `other` parts, and compares them with the previous recorded build.
-- Build statistics are stored in `.build-stats/history.jsonl` and should be committed to Git so build sizes can be compared across changes. Entries record the timestamp, commit, branch, unstaged tracked/untracked file paths captured before the build, and total/component sizes in KB only; they do not record the user's name.
-- During routine coding, do not inspect or modify `opencode.jsonc`, `.opencode/`, or `.build-stats/history.jsonl` unless the task explicitly involves OpenCode configuration, agents/commands, or build metrics. Add real build measurements through `npm run build:stats`; do not manually invent or alter historical measurements unless explicitly asked.
+- Single-package Next.js 16 app. Routes and global styles are in `app/`; reusable UI is in `components/`.
+- Use `@atoms`, `@molecules`, `@constants`, and `@tests` for cross-folder imports. Their `index.ts` files list public exports; use these root aliases rather than deep component paths. `@/*` is the root alias for other project files. Same-folder `./` imports are allowed for private files and barrel re-exports; parent-relative `../` imports are rejected by ESLint.
+- Run `npm run check` for lint, typecheck, Prettier, and tests. Use `npm run format` to format files.
+- Read the installed guide in `node_modules/next/dist/docs/` before changing Next.js APIs or conventions. `cacheComponents` and `partialPrefetching` are enabled.
+- After production-bundle changes, run `npm run build:stats` and commit the updated `.build-stats/history.jsonl`.
+- Do not inspect or change `opencode.jsonc`, `.opencode/`, or `.build-stats/history.jsonl` unless relevant to the task. Record real build measurements with `npm run build:stats`; do not invent history unless explicitly asked.

@@ -1,4 +1,4 @@
-import { CardHello } from "../components/molecules/card-hello/CardHello";
+import { CardHello } from "@molecules";
 
 export default function Home() {
   return <CardHello />;
