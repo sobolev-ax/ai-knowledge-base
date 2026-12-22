@@ -1,5 +1,13 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## OpenCode
+
+This project includes a project-level OpenCode configuration in `opencode.jsonc`.
+The configured default model is `openai/gpt-6-luna`; `anthropic/claude-sonnet-4-5`
+is included there as a commented-out example alternative and can be removed or
+enabled as needed. This records the project's OpenCode setup, not a verified
+history of which models were used to create its code.
+
 ## Getting Started
 
 First, run the development server:
