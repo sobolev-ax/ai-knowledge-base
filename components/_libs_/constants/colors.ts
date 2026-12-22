@@ -1,0 +1,15 @@
+export const colors = {
+  primary: "#263d32",
+  primaryHover: "#385746",
+  onPrimary: "#ffffff",
+  secondaryBorder: "#c9cec7",
+  secondaryHover: "#f5f7f4",
+  surface: "#ffffff",
+  text: "#20231f",
+  mutedText: "#66695f",
+  page: "#f7f6f2",
+  eyebrow: "#777a6e",
+  focus: "#93c5fd",
+  danger: "#dc2626",
+  dangerHover: "#b91c1c",
+} as const;

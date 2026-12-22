@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import styles from "./Button.module.css";
+import { ButtonRoot, Spinner } from "./Button.styles";
 
 export type ButtonVariant = "primary" | "secondary" | "danger";
 
@@ -22,23 +22,16 @@ export function Button({
   "aria-busy": ariaBusy,
   ...props
 }: ButtonProps) {
-  const classes = [
-    styles.button,
-    styles[variant],
-    className,
-  ]
-    .filter(Boolean)
-    .join(" ");
-
   return (
-    <button
+    <ButtonRoot
       {...props}
-      className={classes}
+      $variant={variant}
+      className={className}
       disabled={disabled || loading}
       aria-busy={loading || ariaBusy}
     >
-      {loading && <span className={styles.spinner} aria-hidden="true" />}
+      {loading && <Spinner aria-hidden="true" />}
       {children}
-    </button>
+    </ButtonRoot>
   );
 }
