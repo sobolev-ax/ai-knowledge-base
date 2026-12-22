@@ -9,11 +9,13 @@ exports[`Button snapshots > renders the danger variant 1`] = `
       Continue
     </button>
   </DocumentFragment>,
-  "styles": "<style data-styled="true" data-styled-version="6.7.0">.kTZrCA{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#dc2626;color:#ffffff;}/*!sc*/
+  "styles": "<style data-styled="true" data-styled-version="6.7.0">:root{color-scheme:light;}/*!sc*/
+data-styled.g1[id="sc-global-gKPCvI"]{content:"sc-global-gKPCvI1,"}/*!sc*/
+.kTZrCA{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#dc2626;color:#ffffff;}/*!sc*/
 .kTZrCA:not(:disabled):hover{background:#b91c1c;}/*!sc*/
 .kTZrCA:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
 .kTZrCA:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
-data-styled.g1[id="sc-bdnzsD"]{content:"kTZrCA,"}/*!sc*/
+data-styled.g2[id="sc-bdnzsD"]{content:"kTZrCA,"}/*!sc*/
 </style>",
 }
 `;
@@ -33,16 +35,18 @@ exports[`Button snapshots > renders the loading state 1`] = `
       Saving
     </button>
   </DocumentFragment>,
-  "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
+  "styles": "<style data-styled="true" data-styled-version="6.7.0">:root{color-scheme:light;}/*!sc*/
+data-styled.g1[id="sc-global-gKPCvI"]{content:"sc-global-gKPCvI1,"}/*!sc*/
+.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
 .ifpgKV:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
-data-styled.g1[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
+data-styled.g2[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
 @keyframes bqZzKE{to{transform:rotate(360deg);}}/*!sc*/
-data-styled.g2[id="sc-keyframes-bqZzKE"]{content:"bqZzKE,"}/*!sc*/
+data-styled.g3[id="sc-keyframes-bqZzKE"]{content:"bqZzKE,"}/*!sc*/
 .bYtHMz{width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:bqZzKE 700ms linear infinite;}/*!sc*/
 @media (prefers-reduced-motion: reduce){.bYtHMz{animation-duration:1.5s;}}/*!sc*/
-data-styled.g3[id="sc-gtstiM"]{content:"bYtHMz,"}/*!sc*/
+data-styled.g4[id="sc-gtstiM"]{content:"bYtHMz,"}/*!sc*/
 </style>",
 }
 `;
@@ -56,11 +60,13 @@ exports[`Button snapshots > renders the primary variant 1`] = `
       Continue
     </button>
   </DocumentFragment>,
-  "styles": "<style data-styled="true" data-styled-version="6.7.0">.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
+  "styles": "<style data-styled="true" data-styled-version="6.7.0">:root{color-scheme:light;}/*!sc*/
+data-styled.g1[id="sc-global-gKPCvI"]{content:"sc-global-gKPCvI1,"}/*!sc*/
+.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
 .ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
 .ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
 .ifpgKV:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
-data-styled.g1[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
+data-styled.g2[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
 </style>",
 }
 `;
@@ -74,11 +80,13 @@ exports[`Button snapshots > renders the secondary variant 1`] = `
       Continue
     </button>
   </DocumentFragment>,
-  "styles": "<style data-styled="true" data-styled-version="6.7.0">.sSsRc{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;border-color:#c9cec7;background:#ffffff;color:#20231f;}/*!sc*/
+  "styles": "<style data-styled="true" data-styled-version="6.7.0">:root{color-scheme:light;}/*!sc*/
+data-styled.g1[id="sc-global-gKPCvI"]{content:"sc-global-gKPCvI1,"}/*!sc*/
+.sSsRc{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;border-color:#c9cec7;background:#ffffff;color:#20231f;}/*!sc*/
 .sSsRc:not(:disabled):hover{background:#f5f7f4;}/*!sc*/
 .sSsRc:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
 .sSsRc:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
-data-styled.g1[id="sc-bdnzsD"]{content:"sSsRc,"}/*!sc*/
+data-styled.g2[id="sc-bdnzsD"]{content:"sSsRc,"}/*!sc*/
 </style>",
 }
 `;

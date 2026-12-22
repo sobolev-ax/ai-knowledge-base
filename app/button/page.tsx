@@ -39,22 +39,22 @@ const designs = [
 
 export default function ButtonGallery() {
   return (
-    <main className="min-h-screen flex-1 bg-[#f7f6f2] px-6 py-12 text-[#20231f] sm:px-10 sm:py-16">
+    <main className="flex-1 bg-[#f7f6f2] px-6 py-12 text-[#20231f] dark:bg-[#151815] dark:text-[#edf0e9] sm:px-10 sm:py-16">
       <div className="mx-auto max-w-5xl">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-sm font-medium text-[#64695f] transition hover:text-[#263d32] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#263d32]"
+          className="inline-flex items-center gap-2 text-sm font-medium text-[#66695f] transition hover:text-[#20231f] focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20231f] dark:text-[#b2b9ae] dark:hover:text-[#edf0e9] dark:focus-visible:outline-[#edf0e9]"
         >
           <span aria-hidden="true">←</span> На главную
         </Link>
         <header className="mb-10 mt-10 max-w-2xl sm:mb-14">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#777a6e]">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#777a6e] dark:text-[#a9b2a5]">
             Коллекция компонентов
           </p>
           <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
             Дизайны кнопок
           </h1>
-          <p className="mt-4 text-lg leading-8 text-[#66695f]">
+          <p className="mt-4 text-lg leading-8 text-[#66695f] dark:text-[#b2b9ae]">
             Шесть визуальных направлений для одного и того же действия. Наведите
             курсор или перейдите к кнопке с клавиатуры, чтобы увидеть
             интерактивное состояние.
@@ -68,11 +68,11 @@ export default function ButtonGallery() {
           {designs.map((design) => (
             <article
               key={design.name}
-              className="flex min-h-56 flex-col items-start justify-between rounded-2xl border border-[#e7e5dc] bg-white p-6 sm:p-7"
+              className="flex min-h-56 flex-col items-start justify-between rounded-2xl border border-[#e7e5dc] bg-white p-6 sm:p-7 dark:border-[#41483f] dark:bg-[#222722]"
             >
               <div>
                 <h2 className="font-semibold">{design.name}</h2>
-                <p className="mt-2 text-sm leading-6 text-[#777a6e]">
+                <p className="mt-2 text-sm leading-6 text-[#777a6e] dark:text-[#a9b2a5]">
                   {design.description}
                 </p>
               </div>

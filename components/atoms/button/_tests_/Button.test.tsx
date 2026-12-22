@@ -1,6 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { renderWithStyles } from "@tests";
+import { ThemeProvider } from "@theme";
 import { Button, type ButtonVariant } from "../Button";
 
 describe("Button snapshots", () => {
@@ -20,7 +21,11 @@ describe("Button snapshots", () => {
 
 describe("Button behavior", () => {
   it("disables the button and marks it busy while loading", () => {
-    render(<Button loading>Saving</Button>);
+    render(
+      <ThemeProvider>
+        <Button loading>Saving</Button>
+      </ThemeProvider>,
+    );
 
     const button = screen.getByRole("button", { name: "Saving" });
     expect((button as HTMLButtonElement).disabled).toBe(true);

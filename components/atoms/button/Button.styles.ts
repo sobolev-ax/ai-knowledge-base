@@ -4,28 +4,32 @@ import type { ButtonVariant } from "./Button";
 
 const variants = {
   primary: css`
-    background: ${colors.primary};
-    color: ${colors.onPrimary};
+    background: ${({ theme }) => (theme.isDark ? "#a8c9a9" : colors.primary)};
+    color: ${({ theme }) => (theme.isDark ? "#172019" : colors.onPrimary)};
 
     &:not(:disabled):hover {
-      background: ${colors.primaryHover};
+      background: ${({ theme }) =>
+        theme.isDark ? "#c1dfc2" : colors.primaryHover};
     }
   `,
   secondary: css`
-    border-color: ${colors.secondaryBorder};
-    background: ${colors.surface};
-    color: ${colors.text};
+    border-color: ${({ theme }) =>
+      theme.isDark ? "#586358" : colors.secondaryBorder};
+    background: ${({ theme }) => (theme.isDark ? "#222722" : colors.surface)};
+    color: ${({ theme }) => (theme.isDark ? "#edf0e9" : colors.text)};
 
     &:not(:disabled):hover {
-      background: ${colors.secondaryHover};
+      background: ${({ theme }) =>
+        theme.isDark ? "#303830" : colors.secondaryHover};
     }
   `,
   danger: css`
-    background: ${colors.danger};
-    color: ${colors.onPrimary};
+    background: ${({ theme }) => (theme.isDark ? "#f87171" : colors.danger)};
+    color: ${({ theme }) => (theme.isDark ? "#20231f" : colors.onPrimary)};
 
     &:not(:disabled):hover {
-      background: ${colors.dangerHover};
+      background: ${({ theme }) =>
+        theme.isDark ? "#ef4444" : colors.dangerHover};
     }
   `,
 };

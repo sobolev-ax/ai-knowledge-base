@@ -13,6 +13,7 @@ const packages = [
     name: "constants",
     root: path.join(projectRoot, "components/_libs_/constants"),
   },
+  { name: "theme", root: path.join(projectRoot, "components/_libs_/theme") },
   { name: "tests", root: path.join(projectRoot, "tests") },
 ];
 

@@ -8,9 +8,9 @@ export const Card = styled.section`
   width: 100%;
   max-width: 32rem;
   padding: 2rem;
-  border: 1px solid #e7e5dc;
+  border: 1px solid ${({ theme }) => (theme.isDark ? "#41483f" : "#e7e5dc")};
   border-radius: 1.5rem;
-  background: ${colors.surface};
+  background: ${({ theme }) => (theme.isDark ? "#222722" : colors.surface)};
   box-shadow: 0 1px 2px rgb(32 35 31 / 5%);
 
   @media (min-width: 640px) {
