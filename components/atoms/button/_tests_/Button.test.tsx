@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { renderWithStyles } from "../../../../tests/utils/renderWithStyles";
+import { renderWithStyles } from "@tests";
 import { Button, type ButtonVariant } from "../Button";
 
 describe("Button snapshots", () => {

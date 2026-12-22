@@ -1,6 +1,5 @@
 import styled from "styled-components";
-import { colors } from "../../_libs_/constants/colors";
-import { fontSizes, fontWeights, lineHeights } from "../../_libs_/constants/text";
+import { colors, fontSizes, fontWeights, lineHeights } from "@constants";
 
 export const Page = styled.main`
   display: flex;
