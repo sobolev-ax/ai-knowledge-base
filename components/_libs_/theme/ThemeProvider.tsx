@@ -58,20 +58,36 @@ const GlobalThemeStyle = createGlobalStyle`
   }
 `;
 
-export function ThemeProvider({ children }: { children: ReactNode }) {
-  const isDark = useSyncExternalStore(
+type ThemeProviderProps = {
+  children: ReactNode;
+  mode?: ThemeFlag;
+  onModeChange?: (mode: ThemeFlag) => void;
+};
+
+export function ThemeProvider({
+  children,
+  mode,
+  onModeChange,
+}: ThemeProviderProps) {
+  const storedMode = useSyncExternalStore(
     subscribe,
     getSnapshot,
     (): ThemeFlag => false,
   );
+  const isDark = mode ?? storedMode;
 
   useEffect(() => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
   }, [isDark]);
 
   const toggle = useCallback(() => {
-    setSnapshot(!getSnapshot());
-  }, []);
+    const nextMode = !isDark;
+    if (onModeChange) {
+      onModeChange(nextMode);
+      return;
+    }
+    setSnapshot(nextMode);
+  }, [isDark, onModeChange]);
 
   return (
     <ThemeContext.Provider value={{ isDark, toggle }}>

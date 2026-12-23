@@ -16,6 +16,9 @@ npm run dev
 | Команда                   | Назначение                                                                   |
 | ------------------------- | ---------------------------------------------------------------------------- |
 | `npm run check`           | ESLint, TypeScript, Prettier и тесты                                         |
+| `npm run test`            | Запустить тесты один раз                                                     |
+| `npm run test:watch`      | Запустить тесты в watch-режиме                                               |
+| `npm run test:update`     | Запустить тесты и обновить снепшоты                                          |
 | `npm run format`          | Применить форматирование                                                     |
 | `npm run build`           | Собрать production-версию                                                    |
 | `npm run build:stats`     | Собрать приложение и записать размеры `.next` в `.build-stats/history.jsonl` |
@@ -32,6 +35,8 @@ npm run dev
 - `components/_libs_/constants/` — общие цветовые и текстовые токены.
 - `components/**/_tests_/` — тесты компонентов; снепшоты хранятся в `_snapshots_/`.
 - `tests/` — общие тестовые утилиты.
+
+Для обычного запуска используйте `npm run test`. Если изменения разметки или стилей ожидаемо поменяли снепшоты, обновите их командой `npm run test:update`, а затем проверьте результат в diff.
 
 ## Storybook
 

@@ -16,6 +16,7 @@
     "format:check": "prettier --check \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" \".storybook/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json README.md",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:update": "vitest run --update",
     "check": "npm run lint && npm run typecheck && npm run format:check && npm run test"
   },
   "dependencies": {

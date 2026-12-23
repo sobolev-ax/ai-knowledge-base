@@ -8,3 +8,5 @@ export { Button } from "./button/Button";
 export type { ButtonProps, ButtonSize, ButtonVariant } from "./button/types";
 export { Toggle } from "./toggle/Toggle";
 export type { ToggleProps } from "./toggle/types";
+export { Logo } from "./logo/Logo";
+export type { LogoProps, LogoVariant } from "./logo/types";
