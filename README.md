@@ -13,21 +13,29 @@ npm run dev
 
 ## Команды
 
-| Команда               | Назначение                                                                   |
-| --------------------- | ---------------------------------------------------------------------------- |
-| `npm run check`       | ESLint, TypeScript, Prettier и тесты                                         |
-| `npm run format`      | Применить форматирование                                                     |
-| `npm run build`       | Собрать production-версию                                                    |
-| `npm run build:stats` | Собрать приложение и записать размеры `.next` в `.build-stats/history.jsonl` |
+| Команда                   | Назначение                                                                   |
+| ------------------------- | ---------------------------------------------------------------------------- |
+| `npm run check`           | ESLint, TypeScript, Prettier и тесты                                         |
+| `npm run format`          | Применить форматирование                                                     |
+| `npm run build`           | Собрать production-версию                                                    |
+| `npm run build:stats`     | Собрать приложение и записать размеры `.next` в `.build-stats/history.jsonl` |
+| `npm run storybook`       | Запустить Storybook на `http://localhost:6006`                               |
+| `npm run build:storybook` | Собрать Storybook в `storybook-static/`                                      |
 
 ## Структура
 
 - `app/` — страницы и общие стили приложения.
 - `components/atoms/` — базовые компоненты.
 - `components/business/` — компоненты из нескольких атомов.
+- `components/layouts/` — общие макеты страниц.
+- `components/pages/` — компоненты страниц.
 - `components/_libs_/constants/` — общие цветовые и текстовые токены.
 - `components/**/_tests_/` — тесты компонентов; снепшоты хранятся в `_snapshots_/`.
 - `tests/` — общие тестовые утилиты.
+
+## Storybook
+
+Storybook запускается отдельно от Next.js-приложения. Истории компонентов находятся рядом с атомами и бизнес-компонентами. Запустите `npm run storybook` и откройте [http://localhost:6006](http://localhost:6006); для production-сборки используйте `npm run build:storybook`.
 
 ## OpenCode
 
