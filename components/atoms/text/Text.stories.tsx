@@ -6,6 +6,13 @@ const meta = {
   title: "Atoms/Text",
   component: Text,
   parameters: { layout: "fullscreen" },
+  argTypes: {
+    theming: {
+      control: "select",
+      options: ["none", "base"],
+      labels: { none: "Отсутствует темизация", base: "Базовая тема" },
+    },
+  },
 } satisfies Meta<typeof Text>;
 
 export default meta;

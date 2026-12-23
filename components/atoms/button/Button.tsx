@@ -26,6 +26,7 @@ export function Button({
       {loading && <Spinner aria-hidden="true" />}
       {!loading && leftIcon && <Icon name={leftIcon} />}
       <Text
+        theming="none"
         size={
           size === "s" ? "button_3" : size === "l" ? "button_1" : "button_2"
         }

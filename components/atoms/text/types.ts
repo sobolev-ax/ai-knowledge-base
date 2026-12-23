@@ -21,9 +21,12 @@ export type TextColor =
   | "danger"
   | "dangerHover";
 
+export type TextTheming = "none" | "base";
+
 export type TextProps = Omit<HTMLAttributes<HTMLElement>, "color"> & {
   as?: ElementType;
   size?: TextSize;
   color?: TextColor;
+  theming?: TextTheming;
   weight?: "regular" | "medium";
 };

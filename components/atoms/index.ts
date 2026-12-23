@@ -1,5 +1,5 @@
 export { Text } from "./text/Text";
-export type { TextColor, TextProps, TextSize } from "./text/types";
+export type { TextColor, TextProps, TextSize, TextTheming } from "./text/types";
 export { Link } from "./link/Link";
 export type { LinkDesign, LinkProps } from "./link/types";
 export { Icon } from "./icon/Icon";
