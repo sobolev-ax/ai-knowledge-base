@@ -6,6 +6,13 @@ const meta = {
   title: "Atoms/Link",
   component: Link,
   parameters: { layout: "fullscreen" },
+  argTypes: {
+    theming: {
+      control: "select",
+      options: ["none", "base"],
+      labels: { none: "Отсутствует темизация", base: "Базовая тема" },
+    },
+  },
 } satisfies Meta<typeof Link>;
 
 export default meta;

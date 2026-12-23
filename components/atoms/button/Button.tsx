@@ -24,7 +24,7 @@ export function Button({
   const content = (
     <>
       {loading && <Spinner aria-hidden="true" />}
-      {!loading && leftIcon && <Icon name={leftIcon} />}
+      {!loading && leftIcon && <Icon name={leftIcon} theming="none" />}
       <Text
         theming="none"
         size={
@@ -34,7 +34,7 @@ export function Button({
       >
         {children}
       </Text>
-      {!loading && rightIcon && <Icon name={rightIcon} />}
+      {!loading && rightIcon && <Icon name={rightIcon} theming="none" />}
     </>
   );
 

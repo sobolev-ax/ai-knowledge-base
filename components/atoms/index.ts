@@ -1,9 +1,9 @@
 export { Text } from "./text/Text";
 export type { TextColor, TextProps, TextSize, TextTheming } from "./text/types";
 export { Link } from "./link/Link";
-export type { LinkDesign, LinkProps } from "./link/types";
+export type { LinkDesign, LinkProps, LinkTheming } from "./link/types";
 export { Icon } from "./icon/Icon";
-export type { IconName, IconProps } from "./icon/types";
+export type { IconName, IconProps, IconTheming } from "./icon/types";
 export { Button } from "./button/Button";
 export type { ButtonProps, ButtonSize, ButtonVariant } from "./button/types";
 export { Toggle } from "./toggle/Toggle";

@@ -2,7 +2,13 @@ import { IconRoot } from "./Icon.styles";
 import { iconPaths } from "./constants";
 import type { IconProps } from "./types";
 
-export function Icon({ name, color = "inherit", title, ...props }: IconProps) {
+export function Icon({
+  name,
+  color,
+  theming = "base",
+  title,
+  ...props
+}: IconProps) {
   const accessibleName = title ?? props["aria-label"];
   return (
     <IconRoot
@@ -13,6 +19,7 @@ export function Icon({ name, color = "inherit", title, ...props }: IconProps) {
       strokeLinecap="round"
       strokeLinejoin="round"
       $color={color}
+      $theming={theming}
       aria-hidden={accessibleName ? undefined : true}
       role={accessibleName ? "img" : undefined}
       aria-label={accessibleName}
