@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Link mocks > matches the mock data snapshot 1`] = `
+{
+  "linkStoryArgs": {
+    "children": "Link",
+    "href": "#example",
+  },
+  "linkStoryExamples": [
+    {
+      "children": "Header link",
+      "design": "header",
+      "href": "#header",
+    },
+    {
+      "children": "Footer link",
+      "design": "footer",
+      "href": "#footer",
+    },
+    {
+      "children": "Unstyled link",
+      "design": "unstyled",
+      "href": "#unstyled",
+    },
+  ],
+  "linkStoryTitle": "Link",
+}
+`;

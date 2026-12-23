@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Text } from "@atoms";
 import { Header } from "@business";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import { headerStoryContent } from "./_mocks_/Header.mocks";
 
 const meta = {
   title: "Molecules/Header",
@@ -18,10 +19,10 @@ export const Default: Story = {
       <Header />
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Хедер
+          {headerStoryContent.title}
         </Text>
         <Text as="p" size="body_2">
-          Немного текста для объемности
+          {headerStoryContent.description}
         </Text>
       </PageLayoutBody>
     </PageLayout>

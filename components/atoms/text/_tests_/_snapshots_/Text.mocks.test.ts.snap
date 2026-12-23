@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Text mocks > matches the mock data snapshot 1`] = `
+{
+  "textStoryArgs": {
+    "children": "Text example",
+    "size": "body_1",
+  },
+  "textStoryExamples": [
+    {
+      "as": "p",
+      "children": "Body text example",
+      "size": "body_1",
+    },
+    {
+      "as": "p",
+      "children": "A smaller body text example",
+      "size": "body_2",
+    },
+    {
+      "as": "span",
+      "children": "Button text example",
+      "size": "button_1",
+    },
+  ],
+  "textStoryTitle": "Text",
+}
+`;

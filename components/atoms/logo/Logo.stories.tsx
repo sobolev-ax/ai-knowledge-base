@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Logo, Text } from "@atoms";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import { logoStoryContent } from "./_mocks_/Logo.mocks";
 
 const meta = {
   title: "Atoms/Logo",
@@ -16,10 +17,10 @@ export const Variants: Story = {
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Logo
+          {logoStoryContent.title}
         </Text>
-        <Logo />
-        <Logo logo="none" />
+        <Logo logo={logoStoryContent.variants[0]} />
+        <Logo logo={logoStoryContent.variants[1]} />
       </PageLayoutBody>
     </PageLayout>
   ),

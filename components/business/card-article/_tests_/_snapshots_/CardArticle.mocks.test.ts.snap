@@ -1,0 +1,23 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CardArticle mocks > matches the mock data snapshot 1`] = `
+{
+  "cardArticleStoryArgs": {
+    "children": null,
+  },
+  "cardArticleStoryContent": {
+    "ariaLabelledBy": "card-article-title",
+    "headingId": "card-article-title",
+    "link": {
+      "children": "Читать статью",
+      "href": "#article-details",
+    },
+    "paragraphs": [
+      "Это первый абзац статьи. В нём можно разместить краткое описание материала.",
+      "Это другой абзац с дополнительной информацией и подробностями.",
+    ],
+    "storyTitle": "CardArticle",
+    "title": "Заголовок статьи",
+  },
+}
+`;

@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Toggle mocks > matches the mock data snapshot 1`] = `
+{
+  "toggleStoryArgs": {
+    "aria-label": "Toggle",
+    "checked": false,
+  },
+  "toggleStoryExamples": [
+    {
+      "aria-label": "Toggle on",
+      "checked": true,
+    },
+    {
+      "aria-label": "Toggle disabled",
+      "checked": false,
+      "disabled": true,
+    },
+  ],
+  "toggleStoryTitle": "Toggle",
+  "toggleTestArgs": {
+    "aria-label": "Example toggle",
+    "checked": false,
+  },
+}
+`;

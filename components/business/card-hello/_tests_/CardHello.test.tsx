@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { renderWithStyles } from "@tests";
 import { ThemeProvider } from "@theme";
 import { CardHello } from "../CardHello";
+import { cardHelloTestContent } from "../_mocks_/CardHello.mocks";
 
 afterEach(cleanup);
 
@@ -18,8 +19,12 @@ describe("CardHello", () => {
       </ThemeProvider>,
     );
 
-    expect(screen.getByRole("heading", { name: "Hello" })).not.toBeNull();
-    expect(screen.getByRole("button", { name: "Ответить" })).not.toBeNull();
+    expect(
+      screen.getByRole("heading", { name: cardHelloTestContent.heading }),
+    ).not.toBeNull();
+    expect(
+      screen.getByRole("button", { name: cardHelloTestContent.replyButton }),
+    ).not.toBeNull();
   });
 
   it("shows a greeting alert when the reply button is clicked", () => {
@@ -30,9 +35,11 @@ describe("CardHello", () => {
       </ThemeProvider>,
     );
 
-    fireEvent.click(getByRole("button", { name: "Ответить" }));
+    fireEvent.click(
+      getByRole("button", { name: cardHelloTestContent.replyButton }),
+    );
 
-    expect(alert).toHaveBeenCalledWith("И вам Hello");
+    expect(alert).toHaveBeenCalledWith(cardHelloTestContent.replyAlert);
     alert.mockRestore();
   });
 });

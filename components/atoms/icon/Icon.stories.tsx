@@ -1,6 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Icon, Text } from "@atoms";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import {
+  iconStoryArgs,
+  iconStoryExamples,
+  iconStoryTitle,
+} from "./_mocks_/Icon.mocks";
 
 const meta = {
   title: "Atoms/Icon",
@@ -19,16 +24,17 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
-  args: { name: "document" },
+  args: iconStoryArgs,
   render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Icon
+          {iconStoryTitle}
         </Text>
         <Icon {...args} />
-        <Icon name="arrowLeft" />
-        <Icon name="arrowRight" />
+        {iconStoryExamples.map((name) => (
+          <Icon key={name} name={name} />
+        ))}
       </PageLayoutBody>
     </PageLayout>
   ),

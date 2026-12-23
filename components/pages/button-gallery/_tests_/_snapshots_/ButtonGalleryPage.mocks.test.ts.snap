@@ -1,0 +1,46 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ButtonGalleryPage mocks > matches the mock data snapshot 1`] = `
+{
+  "buttonGalleryDesigns": [
+    {
+      "description": "Насыщенная заливка для главного действия.",
+      "name": "01 — Основная",
+      "variant": "primary",
+    },
+    {
+      "description": "Спокойный вариант для вторичных действий.",
+      "name": "02 — Контурная",
+      "variant": "outline",
+    },
+    {
+      "description": "Нежный цветовой акцент без лишнего контраста.",
+      "name": "03 — Мягкая",
+      "variant": "soft",
+    },
+    {
+      "description": "Компактная графичная кнопка с чётким контрастом.",
+      "name": "04 — Тёмная",
+      "variant": "dark",
+    },
+    {
+      "description": "Лёгкое оформление для менее приоритетного действия.",
+      "name": "05 — Текстовая",
+      "variant": "text",
+    },
+    {
+      "description": "Тёплый заметный вариант для особого предложения.",
+      "name": "06 — Акцентная",
+      "variant": "accent",
+    },
+  ],
+  "buttonGalleryStoryContent": {
+    "action": "Попробовать",
+    "backLink": "На главную",
+    "description": "Шесть визуальных направлений для одного и того же действия. Наведите курсор или перейдите к кнопке с клавиатуры, чтобы увидеть интерактивное состояние.",
+    "designsLabel": "Варианты дизайна кнопки",
+    "eyebrow": "Коллекция компонентов",
+    "title": "Дизайны кнопок",
+  },
+}
+`;

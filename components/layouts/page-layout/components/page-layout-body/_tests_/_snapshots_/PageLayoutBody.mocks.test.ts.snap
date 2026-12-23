@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PageLayoutBody mocks > matches the mock data snapshot 1`] = `
+{
+  "pageLayoutBodyStoryArgs": {
+    "children": null,
+  },
+  "pageLayoutBodyStoryContent": {
+    "standard": {
+      "description": "Existing single-column content layout.",
+      "title": "Standard layout",
+    },
+    "threeColumns": {
+      "aside": "Contents",
+      "chat": "Chat",
+      "description": "Wider central column.",
+      "title": "Main content",
+    },
+    "whiteBackground": "White background",
+  },
+  "pageLayoutBodyStoryProps": {
+    "threeColumns": {
+      "aside": {
+        "background": "gray",
+        "placement": "aside",
+      },
+      "center": {
+        "background": "white",
+        "placement": "center",
+      },
+      "design": "three-columns",
+    },
+    "whiteBackground": "white",
+  },
+  "pageLayoutBodyStoryTitles": {
+    "standard": "Standard layout",
+    "threeColumns": "Main content",
+    "whiteBackground": "White background",
+  },
+}
+`;

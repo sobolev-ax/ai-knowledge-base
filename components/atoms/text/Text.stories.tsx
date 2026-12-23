@@ -1,6 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Text } from "@atoms";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import {
+  textStoryArgs,
+  textStoryExamples,
+  textStoryTitle,
+} from "./_mocks_/Text.mocks";
 
 const meta = {
   title: "Atoms/Text",
@@ -19,23 +24,17 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
-  args: { children: "Text example", size: "body_1" },
+  args: textStoryArgs,
   render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Text
+          {textStoryTitle}
         </Text>
         <Text {...args} />
-        <Text as="p" size="body_1">
-          Body text example
-        </Text>
-        <Text as="p" size="body_2">
-          A smaller body text example
-        </Text>
-        <Text as="span" size="button_1">
-          Button text example
-        </Text>
+        {textStoryExamples.map((example) => (
+          <Text key={example.children} {...example} />
+        ))}
       </PageLayoutBody>
     </PageLayout>
   ),

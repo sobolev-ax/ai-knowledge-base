@@ -8,6 +8,7 @@ import {
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { ThemeProvider } from "@theme";
 import { SwitchTheme } from "../SwitchTheme";
+import { switchThemeTestData } from "../_mocks_/SwitchTheme.mocks";
 
 afterEach(cleanup);
 
@@ -23,15 +24,21 @@ describe("SwitchTheme", () => {
       </ThemeProvider>,
     );
 
-    const toggle = screen.getByRole("switch", { name: "Тёмная тема" });
-    expect(toggle.getAttribute("aria-checked")).toBe("false");
+    const toggle = screen.getByRole("switch", {
+      name: switchThemeTestData.label,
+    });
+    expect(toggle.getAttribute("aria-checked")).toBe(
+      String(switchThemeTestData.initialChecked),
+    );
 
     fireEvent.click(toggle);
 
     await waitFor(() => {
-      expect(toggle.getAttribute("aria-checked")).toBe("true");
-      expect(window.localStorage.getItem("ai-knowledge-base-theme")).toBe(
-        "true",
+      expect(toggle.getAttribute("aria-checked")).toBe(
+        String(switchThemeTestData.enabledChecked),
+      );
+      expect(window.localStorage.getItem(switchThemeTestData.storageKey)).toBe(
+        switchThemeTestData.enabledValue,
       );
     });
   });

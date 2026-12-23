@@ -1,0 +1,14 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CardHello mocks > matches the mock data snapshot 1`] = `
+{
+  "cardHelloStoryContent": {
+    "title": "CardHello",
+  },
+  "cardHelloTestContent": {
+    "heading": "Hello",
+    "replyAlert": "И вам Hello",
+    "replyButton": "Ответить",
+  },
+}
+`;

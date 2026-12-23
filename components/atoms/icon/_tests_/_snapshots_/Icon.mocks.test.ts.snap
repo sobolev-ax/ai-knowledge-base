@@ -1,0 +1,14 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Icon mocks > matches the mock data snapshot 1`] = `
+{
+  "iconStoryArgs": {
+    "name": "document",
+  },
+  "iconStoryExamples": [
+    "arrowLeft",
+    "arrowRight",
+  ],
+  "iconStoryTitle": "Icon",
+}
+`;

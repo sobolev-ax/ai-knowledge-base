@@ -1,6 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Link, Text } from "@atoms";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import {
+  linkStoryArgs,
+  linkStoryExamples,
+  linkStoryTitle,
+} from "./_mocks_/Link.mocks";
 
 const meta = {
   title: "Atoms/Link",
@@ -19,23 +24,17 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
-  args: { href: "#example", children: "Link" },
+  args: linkStoryArgs,
   render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Link
+          {linkStoryTitle}
         </Text>
         <Link {...args} />
-        <Link href="#header" design="header">
-          Header link
-        </Link>
-        <Link href="#footer" design="footer">
-          Footer link
-        </Link>
-        <Link href="#unstyled" design="unstyled">
-          Unstyled link
-        </Link>
+        {linkStoryExamples.map((example) => (
+          <Link key={example.href} {...example} />
+        ))}
       </PageLayoutBody>
     </PageLayout>
   ),

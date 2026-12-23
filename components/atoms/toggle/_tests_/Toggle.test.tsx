@@ -1,6 +1,7 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { ThemeProvider } from "@theme";
+import { toggleTestArgs } from "../_mocks_/Toggle.mocks";
 import { Toggle } from "../Toggle";
 
 describe("Toggle", () => {
@@ -12,16 +13,16 @@ describe("Toggle", () => {
 
     render(
       <ThemeProvider>
-        <Toggle
-          aria-label="Example toggle"
-          checked={checked}
-          onChange={onChange}
-        />
+        <Toggle {...toggleTestArgs} checked={checked} onChange={onChange} />
       </ThemeProvider>,
     );
 
-    const toggle = screen.getByRole("switch", { name: "Example toggle" });
-    expect(toggle.getAttribute("aria-checked")).toBe("false");
+    const toggle = screen.getByRole("switch", {
+      name: toggleTestArgs["aria-label"],
+    });
+    expect(toggle.getAttribute("aria-checked")).toBe(
+      String(toggleTestArgs.checked),
+    );
 
     fireEvent.click(toggle);
 

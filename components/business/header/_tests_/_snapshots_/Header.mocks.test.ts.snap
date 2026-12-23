@@ -1,0 +1,8 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Header mocks > matches the mock data snapshot 1`] = `
+{
+  "description": "Немного текста для объемности",
+  "title": "Хедер",
+}
+`;

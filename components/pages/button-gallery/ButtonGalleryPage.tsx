@@ -1,5 +1,8 @@
 import { Page } from "@business";
-import { designs } from "./constants";
+import {
+  buttonGalleryDesigns,
+  buttonGalleryStoryContent,
+} from "./_mocks_/ButtonGalleryPage.mocks";
 import {
   BackLink,
   DesignButton,
@@ -20,27 +23,25 @@ export function ButtonGalleryPage() {
     <Page>
       <GalleryContainer>
         <BackLink href="/">
-          <span aria-hidden="true">←</span> На главную
+          <span aria-hidden="true">←</span> {buttonGalleryStoryContent.backLink}
         </BackLink>
         <GalleryIntro>
-          <GalleryEyebrow>Коллекция компонентов</GalleryEyebrow>
-          <GalleryTitle>Дизайны кнопок</GalleryTitle>
+          <GalleryEyebrow>{buttonGalleryStoryContent.eyebrow}</GalleryEyebrow>
+          <GalleryTitle>{buttonGalleryStoryContent.title}</GalleryTitle>
           <GalleryDescription>
-            Шесть визуальных направлений для одного и того же действия. Наведите
-            курсор или перейдите к кнопке с клавиатуры, чтобы увидеть
-            интерактивное состояние.
+            {buttonGalleryStoryContent.description}
           </GalleryDescription>
         </GalleryIntro>
 
-        <DesignsGrid aria-label="Варианты дизайна кнопки">
-          {designs.map((design) => (
+        <DesignsGrid aria-label={buttonGalleryStoryContent.designsLabel}>
+          {buttonGalleryDesigns.map((design) => (
             <DesignCard key={design.name}>
               <DesignInfo>
                 <DesignName>{design.name}</DesignName>
                 <DesignDescription>{design.description}</DesignDescription>
               </DesignInfo>
               <DesignButton type="button" $variant={design.variant}>
-                Попробовать
+                {buttonGalleryStoryContent.action}
               </DesignButton>
             </DesignCard>
           ))}

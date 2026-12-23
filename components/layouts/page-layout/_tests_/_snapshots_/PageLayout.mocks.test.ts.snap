@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PageLayout mocks > matches the mock data snapshot 1`] = `
+{
+  "pageLayoutStoryArgs": {
+    "children": null,
+  },
+  "pageLayoutStoryTitle": "PageLayout",
+}
+`;

@@ -54,7 +54,7 @@ const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 const GlobalThemeStyle = createGlobalStyle`
   :root {
-    color-scheme: ${({ theme }) => (theme.isDark ? "dark" : "light")};
+    color-scheme: ${({ theme }) => (theme?.isDark ? "dark" : "light")};
   }
 `;
 

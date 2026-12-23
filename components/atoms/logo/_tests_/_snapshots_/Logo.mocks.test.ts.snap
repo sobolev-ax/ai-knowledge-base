@@ -1,0 +1,16 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Logo mocks > matches the mock data snapshot 1`] = `
+{
+  "logoStoryContent": {
+    "title": "Logo",
+    "variants": [
+      "default",
+      "none",
+    ],
+  },
+  "logoTestContent": {
+    "text": "AI-Docs",
+  },
+}
+`;

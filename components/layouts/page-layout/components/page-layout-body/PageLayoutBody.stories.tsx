@@ -3,6 +3,12 @@ import { Text } from "@atoms";
 import { PageLayout } from "../../PageLayout";
 import { PageLayoutBody } from "./PageLayoutBody";
 import { PageLayoutColumn } from "../page-layout-column/PageLayoutColumn";
+import {
+  pageLayoutBodyStoryArgs,
+  pageLayoutBodyStoryContent,
+  pageLayoutBodyStoryProps,
+  pageLayoutBodyStoryTitles,
+} from "./_mocks_/PageLayoutBody.mocks";
 
 const meta = {
   title: "Layouts/PageLayoutBody",
@@ -14,15 +20,15 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Standard: Story = {
-  args: { children: null },
+  args: pageLayoutBodyStoryArgs,
   render: () => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          Standard layout
+          {pageLayoutBodyStoryTitles.standard}
         </Text>
         <Text as="p" size="body_2">
-          Existing single-column content layout.
+          {pageLayoutBodyStoryContent.standard.description}
         </Text>
       </PageLayoutBody>
     </PageLayout>
@@ -30,26 +36,26 @@ export const Standard: Story = {
 };
 
 export const ThreeColumns: Story = {
-  args: { children: null },
+  args: pageLayoutBodyStoryArgs,
   render: () => (
     <PageLayout>
-      <PageLayoutBody design="three-columns">
-        <PageLayoutColumn placement="aside" background="gray">
+      <PageLayoutBody design={pageLayoutBodyStoryProps.threeColumns.design}>
+        <PageLayoutColumn {...pageLayoutBodyStoryProps.threeColumns.aside}>
           <Text as="p" size="body_2">
-            Contents
+            {pageLayoutBodyStoryContent.threeColumns.aside}
           </Text>
         </PageLayoutColumn>
-        <PageLayoutColumn placement="center" background="white">
+        <PageLayoutColumn {...pageLayoutBodyStoryProps.threeColumns.center}>
           <Text as="h1" size="heading_1">
-            Main content
+            {pageLayoutBodyStoryTitles.threeColumns}
           </Text>
           <Text as="p" size="body_2">
-            Wider central column.
+            {pageLayoutBodyStoryContent.threeColumns.description}
           </Text>
         </PageLayoutColumn>
-        <PageLayoutColumn placement="aside" background="gray">
+        <PageLayoutColumn {...pageLayoutBodyStoryProps.threeColumns.aside}>
           <Text as="p" size="body_2">
-            Chat
+            {pageLayoutBodyStoryContent.threeColumns.chat}
           </Text>
         </PageLayoutColumn>
       </PageLayoutBody>
@@ -58,12 +64,12 @@ export const ThreeColumns: Story = {
 };
 
 export const WhiteBackground: Story = {
-  args: { children: null },
+  args: pageLayoutBodyStoryArgs,
   render: () => (
     <PageLayout>
-      <PageLayoutBody background="white">
+      <PageLayoutBody background={pageLayoutBodyStoryProps.whiteBackground}>
         <Text as="h1" size="heading_1">
-          White background
+          {pageLayoutBodyStoryTitles.whiteBackground}
         </Text>
       </PageLayoutBody>
     </PageLayout>

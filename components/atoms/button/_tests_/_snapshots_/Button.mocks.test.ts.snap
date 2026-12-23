@@ -1,0 +1,51 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button mocks > matches the mock data snapshot 1`] = `
+{
+  "buttonLinkTestArgs": {
+    "children": "Continue",
+    "href": "/next",
+    "rightIcon": "arrowRight",
+  },
+  "buttonLoadingTestArgs": {
+    "children": "Saving",
+  },
+  "buttonStoryArgs": {
+    "children": "Button",
+  },
+  "buttonStoryExamples": [
+    {
+      "children": "Secondary",
+      "variant": "secondary",
+    },
+    {
+      "children": "Danger",
+      "variant": "danger",
+    },
+    {
+      "children": "Saving",
+      "loading": true,
+    },
+    {
+      "children": "Disabled",
+      "disabled": true,
+    },
+    {
+      "as": "link",
+      "children": "Link button",
+      "href": "#example",
+      "rightIcon": "arrowRight",
+    },
+  ],
+  "buttonStoryTitle": "Button",
+  "buttonTestArgs": {
+    "children": "Continue",
+    "variant": "primary",
+  },
+  "buttonTestVariants": [
+    "primary",
+    "secondary",
+    "danger",
+  ],
+}
+`;

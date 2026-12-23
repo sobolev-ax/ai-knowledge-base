@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Text } from "@atoms";
 import { SwitchTheme } from "@business";
 import { PageLayout, PageLayoutBody } from "@layouts";
+import { switchThemeStoryTitle } from "./_mocks_/SwitchTheme.mocks";
 
 const meta = {
   title: "Molecules/SwitchTheme",
@@ -17,7 +18,7 @@ export const Default: Story = {
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
-          SwitchTheme
+          {switchThemeStoryTitle}
         </Text>
         <SwitchTheme />
       </PageLayoutBody>
