@@ -7,11 +7,13 @@
     "dev": "next dev",
     "build": "next build",
     "build:stats": "node scripts/build-stats.mjs",
+    "storybook": "storybook dev --port 6006",
+    "build:storybook": "storybook build --output-dir storybook-static",
     "start": "next start",
-    "lint": "eslint app components tests eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs",
+    "lint": "eslint app components tests .storybook eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs",
     "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json README.md",
-    "format:check": "prettier --check \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json README.md",
+    "format": "prettier --write \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" \".storybook/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json README.md",
+    "format:check": "prettier --check \"app/**/*.{ts,tsx,css}\" \"components/**/*.{ts,tsx,css}\" \"tests/**/*.{ts,tsx}\" \".storybook/**/*.{ts,tsx}\" eslint.config.mjs next.config.ts vitest.config.mts prettier.config.mjs tsconfig.json package.json README.md",
     "test": "vitest run",
     "test:watch": "vitest",
     "check": "npm run lint && npm run typecheck && npm run format:check && npm run test"
@@ -23,7 +25,7 @@
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
+    "@storybook/nextjs-vite": "^11.1.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^24.19.5",
@@ -35,7 +37,7 @@
     "husky": "^9.1.7",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.3",
-    "tailwindcss": "4.3.3",
+    "storybook": "^11.1.0",
     "typescript": "^5",
     "vitest": "^5.1.2"
   }

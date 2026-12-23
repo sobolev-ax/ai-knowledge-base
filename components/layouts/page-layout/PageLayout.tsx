@@ -15,12 +15,13 @@ const geistMono = Geist_Mono({
 
 type PageLayoutProps = {
   children: ReactNode;
+  showHeader?: boolean;
 };
 
-export function PageLayout({ children }: PageLayoutProps) {
+export function PageLayout({ children, showHeader = true }: PageLayoutProps) {
   return (
     <LayoutRoot className={`${geistSans.variable} ${geistMono.variable}`}>
-      <Header />
+      {showHeader && <Header />}
       {children}
     </LayoutRoot>
   );

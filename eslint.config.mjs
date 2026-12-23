@@ -11,6 +11,7 @@ const eslintConfig = defineConfig([
       "app/**/*.{js,jsx,ts,tsx,mjs,mts}",
       "components/**/*.{js,jsx,ts,tsx,mjs,mts}",
       "tests/**/*.{js,jsx,ts,tsx,mjs,mts}",
+      ".storybook/**/*.{js,jsx,ts,tsx,mjs,mts}",
     ],
     plugins: {
       boundaries: {
