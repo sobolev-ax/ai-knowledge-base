@@ -9,7 +9,7 @@ const shared = css<{ $variant: ButtonVariant; $size: ButtonSize }>`
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid transparent;
+  border: 1px solid ${colors.transparent};
   border-radius: 0.5rem;
   font: inherit;
   font-weight: ${fontWeights.semibold};
@@ -59,7 +59,7 @@ export const Spinner = styled.span`
   width: 1em;
   height: 1em;
   border: 2px solid currentColor;
-  border-right-color: transparent;
+  border-right-color: ${colors.transparent};
   border-radius: 50%;
   animation: ${spin} 700ms linear infinite;
 

@@ -5,7 +5,7 @@ export const LogoRoot = styled.span`
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: ${({ theme }) => (theme.isDark ? "#edf0e9" : colors.text)};
+  color: ${({ theme }) => (theme.isDark ? colors.darkText : colors.text)};
   font-weight: ${fontWeights.semibold};
   white-space: nowrap;
 `;
@@ -15,7 +15,7 @@ export const LogoMark = styled.svg`
   flex: none;
   width: 2rem;
   height: 2rem;
-  color: ${({ theme }) => (theme.isDark ? "#93c5fd" : colors.primary)};
+  color: ${({ theme }) => (theme.isDark ? colors.darkPrimary : colors.primary)};
 `;
 
 export const LogoName = styled.span`

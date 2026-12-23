@@ -1,16 +1,16 @@
 import styled from "styled-components";
-import { colors } from "@constants";
+import { breakpoints, colors } from "@constants";
 
 export const CardArticleRoot = styled.article`
   width: 100%;
   padding: 1.5rem;
   border: 1px solid
-    ${({ theme }) => (theme.isDark ? "#334155" : colors.secondaryBorder)};
+    ${({ theme }) => (theme.isDark ? colors.darkSurfaceElevated : colors.secondaryBorder)};
   border-radius: 1rem;
-  background: ${({ theme }) => (theme.isDark ? "#1f2937" : colors.surface)};
-  box-shadow: 0 1px 2px rgb(32 35 31 / 5%);
+  background: ${({ theme }) => (theme.isDark ? colors.darkSurface : colors.surface)};
+  box-shadow: 0 1px 2px ${colors.shadowCard};
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     padding: 2rem;
   }
 `;

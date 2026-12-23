@@ -1,5 +1,11 @@
 import styled from "styled-components";
-import { colors, fontSizes, fontWeights, lineHeights } from "@constants";
+import {
+  breakpoints,
+  colors,
+  fontSizes,
+  fontWeights,
+  lineHeights,
+} from "@constants";
 
 export const Card = styled.section`
   display: grid;
@@ -9,12 +15,12 @@ export const Card = styled.section`
   max-width: 32rem;
   padding: 2rem;
   border: 1px solid
-    ${({ theme }) => (theme.isDark ? "#334155" : colors.secondaryBorder)};
+    ${({ theme }) => (theme.isDark ? colors.darkSurfaceElevated : colors.secondaryBorder)};
   border-radius: 1.5rem;
-  background: ${({ theme }) => (theme.isDark ? "#1f2937" : colors.surface)};
-  box-shadow: 0 1px 2px rgb(32 35 31 / 5%);
+  background: ${({ theme }) => (theme.isDark ? colors.darkSurface : colors.surface)};
+  box-shadow: 0 1px 2px ${colors.shadowCard};
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     padding: 3rem;
   }
 `;

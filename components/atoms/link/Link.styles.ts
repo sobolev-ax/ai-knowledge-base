@@ -18,9 +18,21 @@ export const LinkRoot = styled.a<{
     if ($theming === "none" || !theme.isDark) return linkDesigns[$design];
     if ($design === "unstyled") return linkDesigns.unstyled;
     const palette = {
-      header: ["#e2e8f0", "#bfdbfe", "#93c5fd"],
-      footer: ["#93c5fd", "#bfdbfe", "#e2e8f0"],
-      primary: ["#93c5fd", "#bfdbfe", "#e2e8f0"],
+      header: [
+        colors.darkTextStrong,
+        colors.darkPrimaryHover,
+        colors.darkPrimary,
+      ],
+      footer: [
+        colors.darkPrimary,
+        colors.darkPrimaryHover,
+        colors.darkTextStrong,
+      ],
+      primary: [
+        colors.darkPrimary,
+        colors.darkPrimaryHover,
+        colors.darkTextStrong,
+      ],
     }[$design];
     return `
       color: ${palette[0]};

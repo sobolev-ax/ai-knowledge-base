@@ -2,6 +2,7 @@ import Link from "next/link";
 import styled, { css } from "styled-components";
 import {
   colors,
+  breakpoints,
   fontFamilies,
   fontSizes,
   fontWeights,
@@ -35,14 +36,14 @@ export const BackLink = styled(Link)`
   }
 
   [data-theme="dark"] & {
-    color: #cbd5e1;
+    color: ${colors.darkTextMuted};
 
     &:hover {
-      color: #f8fafc;
+      color: ${colors.darkTextStrong};
     }
 
     &:focus-visible {
-      outline-color: #f8fafc;
+      outline-color: ${colors.darkTextStrong};
     }
   }
 `;
@@ -51,7 +52,7 @@ export const GalleryIntro = styled.header`
   max-width: 42rem;
   margin-block: 2.5rem;
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     margin-bottom: 3.5rem;
   }
 `;
@@ -65,7 +66,7 @@ export const GalleryEyebrow = styled.p`
   text-transform: uppercase;
 
   [data-theme="dark"] & {
-    color: #94a3b8;
+    color: ${colors.darkTextSubtle};
   }
 `;
 
@@ -75,7 +76,7 @@ export const GalleryTitle = styled.h1`
   font-weight: ${fontWeights.semibold};
   letter-spacing: -0.025em;
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     font-size: 3rem;
   }
 `;
@@ -87,7 +88,7 @@ export const GalleryDescription = styled.p`
   line-height: ${lineHeights.body};
 
   [data-theme="dark"] & {
-    color: #cbd5e1;
+    color: ${colors.darkTextMuted};
   }
 `;
 
@@ -96,11 +97,11 @@ export const DesignsGrid = styled.section`
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  @media (min-width: 1024px) {
+  @media (min-width: ${breakpoints.lg}) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 `;
@@ -112,17 +113,17 @@ export const DesignCard = styled.article`
   align-items: flex-start;
   justify-content: space-between;
   padding: 1.5rem;
-  border: 1px solid #cbd5e1;
+  border: 1px solid ${colors.secondaryBorder};
   border-radius: 1rem;
   background: ${colors.surface};
 
-  @media (min-width: 640px) {
+  @media (min-width: ${breakpoints.sm}) {
     padding: 1.75rem;
   }
 
   [data-theme="dark"] & {
-    border-color: #334155;
-    background: #1f2937;
+    border-color: ${colors.darkSurfaceElevated};
+    background: ${colors.darkSurface};
   }
 `;
 
@@ -140,7 +141,7 @@ export const DesignDescription = styled.p`
   line-height: ${lineHeights.body};
 
   [data-theme="dark"] & {
-    color: #94a3b8;
+    color: ${colors.darkTextSubtle};
   }
 `;
 
@@ -151,7 +152,7 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
   justify-content: center;
   margin-top: 2rem;
   padding: 0.625rem 1.25rem;
-  border: 1px solid transparent;
+  border: 1px solid ${colors.transparent};
   border-radius: 9999px;
   font-family: ${fontFamilies.sans};
   font-size: ${fontSizes.small};
@@ -174,7 +175,7 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
         return css`
           background: ${colors.primary};
           color: ${colors.onPrimary};
-          box-shadow: 0 8px 20px rgb(35 65 107 / 18%);
+          box-shadow: 0 8px 20px ${colors.shadowPrimary};
 
           &:hover {
             transform: translateY(-2px);
@@ -194,11 +195,11 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
         `;
       case "soft":
         return css`
-          background: #e8f1fc;
+          background: ${colors.softSurface};
           color: ${colors.primary};
 
           &:hover {
-            background: #d7e7fa;
+            background: ${colors.softSurfaceHover};
           }
         `;
       case "dark":
@@ -208,30 +209,30 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
           color: ${colors.onPrimary};
 
           &:hover {
-            background: #334155;
+            background: ${colors.darkSurfaceElevated};
           }
         `;
       case "text":
         return css`
-          background: transparent;
+          background: ${colors.transparent};
           color: ${colors.primary};
           text-decoration: underline;
-          text-decoration-color: #7c9bc2;
+          text-decoration-color: ${colors.linkDecoration};
           text-decoration-thickness: 2px;
           text-underline-offset: 4px;
 
           &:hover {
-            background: #f1f5f9;
+            background: ${colors.secondaryHover};
           }
         `;
       case "accent":
         return css`
-          background: #93c5fd;
-          color: #10213a;
-          box-shadow: 0 6px 16px rgb(35 65 107 / 16%);
+          background: ${colors.darkPrimary};
+          color: ${colors.darkPrimaryText};
+          box-shadow: 0 6px 16px ${colors.shadowPrimarySubtle};
 
           &:hover {
-            background: #bfdbfe;
+            background: ${colors.darkPrimaryHover};
           }
         `;
     }

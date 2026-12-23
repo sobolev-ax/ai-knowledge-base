@@ -4,32 +4,32 @@ import type { ButtonSize } from "./types";
 
 export const buttonVariants = {
   primary: css`
-    background: ${({ theme }) => (theme.isDark ? "#93c5fd" : colors.primary)};
-    color: ${({ theme }) => (theme.isDark ? "#10213a" : colors.onPrimary)};
+    background: ${({ theme }) => (theme.isDark ? colors.darkPrimary : colors.primary)};
+    color: ${({ theme }) => (theme.isDark ? colors.darkPrimaryText : colors.onPrimary)};
 
     &:not(:disabled):not([aria-disabled="true"]):hover {
       background: ${({ theme }) =>
-        theme.isDark ? "#bfdbfe" : colors.primaryHover};
+        theme.isDark ? colors.darkPrimaryHover : colors.primaryHover};
     }
   `,
   secondary: css`
     border-color: ${({ theme }) =>
-      theme.isDark ? "#475569" : colors.secondaryBorder};
-    background: ${({ theme }) => (theme.isDark ? "#1f2937" : colors.surface)};
-    color: ${({ theme }) => (theme.isDark ? "#e2e8f0" : colors.text)};
+      theme.isDark ? colors.darkBorder : colors.secondaryBorder};
+    background: ${({ theme }) => (theme.isDark ? colors.darkSurface : colors.surface)};
+    color: ${({ theme }) => (theme.isDark ? colors.darkTextStrong : colors.text)};
 
     &:not(:disabled):not([aria-disabled="true"]):hover {
       background: ${({ theme }) =>
-        theme.isDark ? "#334155" : colors.secondaryHover};
+        theme.isDark ? colors.darkSurfaceElevated : colors.secondaryHover};
     }
   `,
   danger: css`
-    background: ${({ theme }) => (theme.isDark ? "#f87171" : colors.danger)};
-    color: ${({ theme }) => (theme.isDark ? "#1e293b" : colors.onPrimary)};
+    background: ${({ theme }) => (theme.isDark ? colors.darkDanger : colors.danger)};
+    color: ${({ theme }) => (theme.isDark ? colors.text : colors.onPrimary)};
 
     &:not(:disabled):not([aria-disabled="true"]):hover {
       background: ${({ theme }) =>
-        theme.isDark ? "#ef4444" : colors.dangerHover};
+        theme.isDark ? colors.darkDangerHover : colors.dangerHover};
     }
   `,
 };

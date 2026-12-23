@@ -1,10 +1,11 @@
 import styled, { css } from "styled-components";
+import { breakpoints, colors } from "@constants";
 import type { PageVariant } from "./types";
 
 export const PageRoot = styled.main<{ $variant: PageVariant }>`
   flex: 1;
-  color: #1e293b;
-  background: #f5f7fa;
+  color: ${colors.text};
+  background: ${colors.page};
 
   ${({ $variant }) =>
     $variant === "home"
@@ -19,13 +20,13 @@ export const PageRoot = styled.main<{ $variant: PageVariant }>`
       : css`
           padding: 3rem 1.5rem;
 
-          @media (min-width: 640px) {
+          @media (min-width: ${breakpoints.sm}) {
             padding: 4rem 2.5rem;
           }
         `}
 
   [data-theme="dark"] & {
-    color: #e2e8f0;
-    background: #111827;
+    color: ${colors.darkTextStrong};
+    background: ${colors.darkPageSurface};
   }
 `;

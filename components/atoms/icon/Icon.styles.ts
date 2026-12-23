@@ -13,7 +13,8 @@ export const IconRoot = styled.svg<{
   height: 1em;
   color: ${({ $color, $theming, theme }) => {
     if ($color) return $color === "inherit" ? "inherit" : colors[$color];
-    if ($theming === "base") return theme.isDark ? "#edf0e9" : colors.text;
+    if ($theming === "base")
+      return theme.isDark ? colors.darkText : colors.text;
     return "inherit";
   }};
   vertical-align: middle;

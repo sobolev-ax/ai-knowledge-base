@@ -8,7 +8,7 @@ export const SwitchThemeRoot = styled.div`
 `;
 
 export const Label = styled.span`
-  color: ${({ theme }) => (theme.isDark ? "#edf0e9" : colors.text)};
+  color: ${({ theme }) => (theme.isDark ? colors.darkText : colors.text)};
   font-size: 0.875rem;
   font-weight: 600;
 `;
