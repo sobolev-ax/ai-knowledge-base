@@ -3,6 +3,7 @@ import { PageLayout } from "@layouts";
 import { ThemeProvider } from "@theme";
 
 export default definePreview({
+  addons: [],
   decorators: [
     (Story, context) => (
       <ThemeProvider>
