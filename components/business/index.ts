@@ -1,11 +1,11 @@
-export { ArticleCard } from "./article-card/ArticleCard";
-export { ArticleCardBody } from "./article-card/ArticleCardBody";
-export { ArticleCardHeader } from "./article-card/ArticleCardHeader";
+export { CardArticle } from "./card-article/CardArticle";
+export { CardArticleBody } from "./card-article/CardArticleBody";
+export { CardArticleHeader } from "./card-article/CardArticleHeader";
 export type {
-  ArticleCardBodyProps,
-  ArticleCardHeaderProps,
-  ArticleCardProps,
-} from "./article-card/types";
+  CardArticleBodyProps,
+  CardArticleHeaderProps,
+  CardArticleProps,
+} from "./card-article/types";
 export { CardHello } from "./card-hello/CardHello";
 export { Header } from "./header/Header";
 export { Page } from "./page/Page";

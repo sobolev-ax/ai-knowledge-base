@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { colors } from "@constants";
 
-export const ArticleCardRoot = styled.article`
+export const CardArticleRoot = styled.article`
   width: 100%;
   padding: 1.5rem;
   border: 1px solid ${({ theme }) => (theme.isDark ? "#41483f" : "#e7e5dc")};
@@ -14,7 +14,7 @@ export const ArticleCardRoot = styled.article`
   }
 `;
 
-export const ArticleCardHeaderRoot = styled.header`
+export const CardArticleHeaderRoot = styled.header`
   margin-bottom: 1.5rem;
 
   h1,
@@ -27,7 +27,7 @@ export const ArticleCardHeaderRoot = styled.header`
   }
 `;
 
-export const ArticleCardBodyRoot = styled.div`
+export const CardArticleBodyRoot = styled.div`
   display: flex;
   flex-direction: column;
   align-items: flex-start;

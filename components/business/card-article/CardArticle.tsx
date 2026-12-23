@@ -1,19 +1,19 @@
-import { ArticleCardRoot } from "./ArticleCard.styles";
-import type { ArticleCardProps } from "./types";
+import { CardArticleRoot } from "./CardArticle.styles";
+import type { CardArticleProps } from "./types";
 
-export function ArticleCard({
+export function CardArticle({
   children,
   "aria-label": ariaLabel,
   "aria-labelledby": ariaLabelledBy,
   ...props
-}: ArticleCardProps) {
+}: CardArticleProps) {
   return (
-    <ArticleCardRoot
+    <CardArticleRoot
       aria-label={ariaLabel}
       aria-labelledby={ariaLabelledBy}
       {...props}
     >
       {children}
-    </ArticleCardRoot>
+    </CardArticleRoot>
   );
 }

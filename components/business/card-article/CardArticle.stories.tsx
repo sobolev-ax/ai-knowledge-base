@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button, Text } from "@atoms";
-import { ArticleCard, ArticleCardBody, ArticleCardHeader } from "@business";
+import { CardArticle, CardArticleBody, CardArticleHeader } from "@business";
 
 const meta = {
-  title: "Molecules/ArticleCard",
-  component: ArticleCard,
-} satisfies Meta<typeof ArticleCard>;
+  title: "Molecules/CardArticle",
+  component: CardArticle,
+} satisfies Meta<typeof CardArticle>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
@@ -13,13 +13,13 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   args: { children: "" },
   render: () => (
-    <ArticleCard aria-labelledby="article-card-title">
-      <ArticleCardHeader>
-        <Text as="h2" id="article-card-title" size="heading_2" weight="medium">
+    <CardArticle aria-labelledby="card-article-title">
+      <CardArticleHeader>
+        <Text as="h2" id="card-article-title" size="heading_2" weight="medium">
           Заголовок статьи
         </Text>
-      </ArticleCardHeader>
-      <ArticleCardBody>
+      </CardArticleHeader>
+      <CardArticleBody>
         <Text as="p" size="body_2">
           Это первый абзац статьи. В нём можно разместить краткое описание
           материала.
@@ -30,7 +30,7 @@ export const Default: Story = {
         <Button as="link" href="#article-details" size="m">
           Читать статью
         </Button>
-      </ArticleCardBody>
-    </ArticleCard>
+      </CardArticleBody>
+    </CardArticle>
   ),
 };
