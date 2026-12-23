@@ -23,6 +23,8 @@
       "@atoms": ["./components/atoms/index.ts"],
       "@constants": ["./components/_libs_/constants/index.ts"],
       "@molecules": ["./components/molecules/index.ts"],
+      "@layouts": ["./components/layouts/index.ts"],
+      "@pages": ["./components/pages/index.ts"],
       "@theme": ["./components/_libs_/theme/index.ts"],
       "@tests": ["./tests/index.ts"]
     }

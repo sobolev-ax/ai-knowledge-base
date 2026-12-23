@@ -1,2 +1,2 @@
 export { colors } from "./colors";
-export { fontSizes, fontWeights, lineHeights } from "./text";
+export { fontFamilies, fontSizes, fontWeights, lineHeights } from "./text";

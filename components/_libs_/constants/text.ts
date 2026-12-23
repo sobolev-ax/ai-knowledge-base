@@ -1,3 +1,8 @@
+export const fontFamilies = {
+  sans: "var(--font-geist-sans)",
+  mono: "var(--font-geist-mono)",
+} as const;
+
 export const fontSizes = {
   small: "0.875rem",
   body: "1.125rem",

@@ -12,6 +12,7 @@ import {
   ThemeProvider as StyledThemeProvider,
   createGlobalStyle,
 } from "styled-components";
+import { GlobalStyles } from "./GlobalStyles";
 import type { ThemeFlag } from "./types";
 
 const STORAGE_KEY = "ai-knowledge-base-theme";
@@ -80,6 +81,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   return (
     <ThemeContext.Provider value={{ isDark, toggle }}>
       <StyledThemeProvider theme={{ isDark }}>
+        <GlobalStyles />
         <GlobalThemeStyle />
         {children}
       </StyledThemeProvider>
