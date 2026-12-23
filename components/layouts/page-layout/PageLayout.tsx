@@ -1,5 +1,4 @@
 import { Geist, Geist_Mono } from "next/font/google";
-import { Header } from "@business";
 import { LayoutRoot } from "./PageLayout.styles";
 import type { PageLayoutProps } from "./types";
 
@@ -13,10 +12,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export function PageLayout({ children, showHeader = true }: PageLayoutProps) {
+export function PageLayout({ children, ...props }: PageLayoutProps) {
   return (
-    <LayoutRoot className={`${geistSans.variable} ${geistMono.variable}`}>
-      {showHeader && <Header />}
+    <LayoutRoot
+      className={`${geistSans.variable} ${geistMono.variable}`}
+      {...props}
+    >
       {children}
     </LayoutRoot>
   );

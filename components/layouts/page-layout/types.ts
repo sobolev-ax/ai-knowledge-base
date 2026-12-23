@@ -1,6 +1,9 @@
-import type { ReactNode } from "react";
+import type { HTMLAttributes, ReactNode } from "react";
 
-export type PageLayoutProps = {
+export type PageLayoutProps = HTMLAttributes<HTMLDivElement> & {
   children: ReactNode;
-  showHeader?: boolean;
+};
+
+export type PageLayoutBodyProps = HTMLAttributes<HTMLElement> & {
+  children: ReactNode;
 };

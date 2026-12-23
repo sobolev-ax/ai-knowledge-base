@@ -1,44 +1,36 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Text } from "@atoms";
+import { PageLayout, PageLayoutBody } from "@layouts";
 
 const meta = {
   title: "Atoms/Text",
   component: Text,
-  args: {
-    children: "Reusable typography",
-  },
-  argTypes: {
-    size: {
-      control: "select",
-      options: [
-        "heading_1",
-        "heading_2",
-        "heading_3",
-        "heading_4",
-        "heading_5",
-        "body_1",
-        "body_2",
-        "body_3",
-        "body_4",
-        "body_5",
-        "button_1",
-        "button_2",
-        "button_3",
-        "button_4",
-        "button_5",
-      ],
-    },
-  },
+  parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof Text>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Body: Story = {};
-export const Heading: Story = {
-  args: {
-    as: "h1",
-    size: "heading_1",
-    children: "A page heading",
-  },
+export const Variants: Story = {
+  render: () => (
+    <PageLayout>
+      <PageLayoutBody>
+        <Text as="h1" size="heading_1">
+          Text
+        </Text>
+        <Text as="h2" size="heading_2">
+          Heading example
+        </Text>
+        <Text as="p" size="body_1">
+          Body text example
+        </Text>
+        <Text as="p" size="body_2">
+          A smaller body text example
+        </Text>
+        <Text as="span" size="button_1">
+          Button text example
+        </Text>
+      </PageLayoutBody>
+    </PageLayout>
+  ),
 };

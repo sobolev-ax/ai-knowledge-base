@@ -1,15 +1,12 @@
 import { definePreview } from "@storybook/nextjs-vite";
-import { PageLayout } from "@layouts";
 import { ThemeProvider } from "@theme";
 
 export default definePreview({
   addons: [],
   decorators: [
-    (Story, context) => (
+    (Story) => (
       <ThemeProvider>
-        <PageLayout showHeader={!context.parameters.hidePageHeader}>
-          <Story />
-        </PageLayout>
+        <Story />
       </ThemeProvider>
     ),
   ],

@@ -1,32 +1,35 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { Link } from "@atoms";
+import { Link, Text } from "@atoms";
+import { PageLayout, PageLayoutBody } from "@layouts";
 
 const meta = {
   title: "Atoms/Link",
   component: Link,
-  args: {
-    href: "#example",
-    children: "Example link",
-  },
-  argTypes: {
-    design: {
-      control: "select",
-      options: ["header", "footer", "primary", "unstyled"],
-    },
-  },
+  parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof Link>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Primary: Story = {};
-export const Header: Story = {
-  args: {
-    design: "header",
-  },
-};
-export const Footer: Story = {
-  args: {
-    design: "footer",
-  },
+export const Variants: Story = {
+  args: { href: "#example", children: "Link" },
+  render: () => (
+    <PageLayout>
+      <PageLayoutBody>
+        <Text as="h1" size="heading_1">
+          Link
+        </Text>
+        <Link href="#primary">Primary link</Link>
+        <Link href="#header" design="header">
+          Header link
+        </Link>
+        <Link href="#footer" design="footer">
+          Footer link
+        </Link>
+        <Link href="#unstyled" design="unstyled">
+          Unstyled link
+        </Link>
+      </PageLayoutBody>
+    </PageLayout>
+  ),
 };
