@@ -3,7 +3,8 @@ import { colors } from "@constants";
 
 export const HeaderRoot = styled.header`
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
   width: 100%;
   padding: 1rem 1.5rem;
   border-bottom: 1px solid
@@ -13,4 +14,10 @@ export const HeaderRoot = styled.header`
   @media (min-width: 640px) {
     padding-inline: 2.5rem;
   }
+`;
+
+export const HeaderActions = styled.div`
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
 `;

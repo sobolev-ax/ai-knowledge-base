@@ -10,3 +10,5 @@ export { Toggle } from "./toggle/Toggle";
 export type { ToggleProps } from "./toggle/types";
 export { Logo } from "./logo/Logo";
 export type { LogoProps, LogoVariant } from "./logo/types";
+export { Avatar } from "./avatar/Avatar";
+export type { AvatarProps } from "./avatar/types";

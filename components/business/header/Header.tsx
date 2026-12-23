@@ -1,12 +1,17 @@
 "use client";
 
+import { Avatar, Logo } from "@atoms";
 import { SwitchTheme } from "../switch-theme/SwitchTheme";
-import { HeaderRoot } from "./Header.styles";
+import { HeaderActions, HeaderRoot } from "./Header.styles";
 
 export function Header() {
   return (
     <HeaderRoot>
-      <SwitchTheme />
+      <Logo />
+      <HeaderActions>
+        <SwitchTheme />
+        <Avatar name="Иван Иванов" />
+      </HeaderActions>
     </HeaderRoot>
   );
 }
