@@ -13,6 +13,7 @@ export default definePreview({
     ),
   ],
   parameters: {
+    layout: "fullscreen",
     controls: {
       expanded: true,
     },
