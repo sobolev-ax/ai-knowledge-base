@@ -7,9 +7,7 @@ import {
   fontWeights,
   lineHeights,
 } from "@constants";
-
-type DesignVariant =
-  "primary" | "outline" | "soft" | "dark" | "text" | "accent";
+import type { DesignVariant } from "./types";
 
 export const GalleryContainer = styled.div`
   width: 100%;

@@ -1,6 +1,6 @@
 import styled from "styled-components";
 import { colors, fontSizes, fontWeights, lineHeights } from "@constants";
-import type { TextColor, TextSize } from "./Text";
+import type { TextColor, TextSize } from "./types";
 
 export const TextRoot = styled.span<{
   $size: TextSize;

@@ -1,27 +1,9 @@
-import type { ButtonHTMLAttributes, MouseEvent, ReactNode } from "react";
+import type { MouseEvent } from "react";
 import { Icon, Text } from "@atoms";
-import type { IconName, LinkProps } from "@atoms";
+import type { ButtonProps } from "./types";
 import { ButtonLink, ButtonRoot, Spinner } from "./Button.styles";
 
-export type ButtonVariant = "primary" | "secondary" | "danger";
-export type ButtonSize = "s" | "m" | "l";
-
-export type ButtonProps = Omit<
-  ButtonHTMLAttributes<HTMLButtonElement>,
-  "aria-busy" | "children"
-> & {
-  as?: "button" | "link";
-  variant?: ButtonVariant;
-  size?: ButtonSize;
-  loading?: boolean;
-  "aria-busy"?: boolean | "true" | "false";
-  href?: LinkProps["href"];
-  target?: LinkProps["target"];
-  rel?: LinkProps["rel"];
-  leftIcon?: IconName;
-  rightIcon?: IconName;
-  children: ReactNode;
-};
+export type { ButtonProps, ButtonSize, ButtonVariant } from "./types";
 
 export function Button({
   as = "button",

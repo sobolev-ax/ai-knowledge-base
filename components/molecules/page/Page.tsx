@@ -1,10 +1,5 @@
-import type { ReactNode } from "react";
 import { PageRoot } from "./Page.styles";
-
-type PageProps = {
-  children: ReactNode;
-  variant?: "home" | "content";
-};
+import type { PageProps } from "./types";
 
 export function Page({ children, variant = "content" }: PageProps) {
   return <PageRoot $variant={variant}>{children}</PageRoot>;

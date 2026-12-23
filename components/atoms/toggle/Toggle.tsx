@@ -1,11 +1,5 @@
 import { ToggleRoot, ToggleThumb } from "./Toggle.styles";
-
-export type ToggleProps = {
-  checked: boolean;
-  onChange: (checked: boolean) => void;
-  "aria-label": string;
-  disabled?: boolean;
-};
+import type { ToggleProps } from "./types";
 
 export function Toggle({
   checked,

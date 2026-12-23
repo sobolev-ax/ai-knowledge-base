@@ -1,6 +1,5 @@
 import styled, { css } from "styled-components";
-
-type PageVariant = "home" | "content";
+import type { PageVariant } from "./types";
 
 export const PageRoot = styled.main<{ $variant: PageVariant }>`
   flex: 1;

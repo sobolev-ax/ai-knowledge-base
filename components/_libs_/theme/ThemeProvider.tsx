@@ -13,10 +13,8 @@ import {
   createGlobalStyle,
 } from "styled-components";
 import { GlobalStyles } from "./GlobalStyles";
-import type { ThemeFlag } from "./types";
-
-const STORAGE_KEY = "ai-knowledge-base-theme";
-const CHANGE_EVENT = "theme-change";
+import { CHANGE_EVENT, STORAGE_KEY } from "./constants";
+import type { ThemeContextValue, ThemeFlag } from "./types";
 let inMemoryMode: ThemeFlag = false;
 
 function getSnapshot(): ThemeFlag {
@@ -52,10 +50,7 @@ function setSnapshot(isDark: ThemeFlag) {
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }
 
-const ThemeContext = createContext<{
-  isDark: ThemeFlag;
-  toggle: () => void;
-} | null>(null);
+const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 const GlobalThemeStyle = createGlobalStyle`
   :root {

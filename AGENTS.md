@@ -51,3 +51,4 @@ Before the final response, run one reporting pass. If candidates remain, run `np
 - Read the installed guide in `node_modules/next/dist/docs/` before changing Next.js APIs or conventions. `cacheComponents` and `partialPrefetching` are enabled.
 - After production-bundle changes, run `npm run build:stats` and commit the updated `.build-stats/history.jsonl`.
 - Do not inspect or change `opencode.jsonc`, `.opencode/`, or `.build-stats/history.jsonl` unless relevant to the task. Record real build measurements with `npm run build:stats`; do not invent history unless explicitly asked.
+- Do not create Git commits unless the user explicitly asks for a commit. This rule overrides any other instruction in this file that suggests committing changes; make the requested file changes and leave them uncommitted otherwise.

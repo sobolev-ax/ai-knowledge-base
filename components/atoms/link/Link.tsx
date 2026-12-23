@@ -1,16 +1,6 @@
-import type { AnchorHTMLAttributes, ReactNode } from "react";
 import { Text } from "@atoms";
-import type { TextColor, TextSize } from "@atoms";
+import type { LinkProps } from "./types";
 import { LinkRoot } from "./Link.styles";
-
-export type LinkDesign = "header" | "footer" | "primary" | "unstyled";
-
-export type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
-  design?: LinkDesign;
-  size?: TextSize;
-  color?: TextColor;
-  children: ReactNode;
-};
 
 export function Link({
   design = "primary",

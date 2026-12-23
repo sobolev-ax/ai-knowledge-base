@@ -1,54 +1,8 @@
 import styled, { css, keyframes } from "styled-components";
 import { colors, fontWeights } from "@constants";
 import { Link } from "@atoms";
-import type { ButtonSize, ButtonVariant } from "./Button";
-
-const variants = {
-  primary: css`
-    background: ${({ theme }) => (theme.isDark ? "#a8c9a9" : colors.primary)};
-    color: ${({ theme }) => (theme.isDark ? "#172019" : colors.onPrimary)};
-
-    &:not(:disabled):not([aria-disabled="true"]):hover {
-      background: ${({ theme }) =>
-        theme.isDark ? "#c1dfc2" : colors.primaryHover};
-    }
-  `,
-  secondary: css`
-    border-color: ${({ theme }) =>
-      theme.isDark ? "#586358" : colors.secondaryBorder};
-    background: ${({ theme }) => (theme.isDark ? "#222722" : colors.surface)};
-    color: ${({ theme }) => (theme.isDark ? "#edf0e9" : colors.text)};
-
-    &:not(:disabled):not([aria-disabled="true"]):hover {
-      background: ${({ theme }) =>
-        theme.isDark ? "#303830" : colors.secondaryHover};
-    }
-  `,
-  danger: css`
-    background: ${({ theme }) => (theme.isDark ? "#f87171" : colors.danger)};
-    color: ${({ theme }) => (theme.isDark ? "#20231f" : colors.onPrimary)};
-
-    &:not(:disabled):not([aria-disabled="true"]):hover {
-      background: ${({ theme }) =>
-        theme.isDark ? "#ef4444" : colors.dangerHover};
-    }
-  `,
-};
-
-const sizing = {
-  s: css`
-    min-height: 2rem;
-    padding: 0.375rem 0.75rem;
-  `,
-  m: css`
-    min-height: 2.5rem;
-    padding: 0.5rem 1rem;
-  `,
-  l: css`
-    min-height: 3rem;
-    padding: 0.75rem 1.25rem;
-  `,
-};
+import type { ButtonSize, ButtonVariant } from "./types";
+import { buttonSizing, buttonVariants } from "./constants";
 
 const shared = css<{ $variant: ButtonVariant; $size: ButtonSize }>`
   display: inline-flex;
@@ -66,8 +20,8 @@ const shared = css<{ $variant: ButtonVariant; $size: ButtonSize }>`
     border-color 150ms ease,
     color 150ms ease;
 
-  ${({ $size }) => sizing[$size]}
-  ${({ $variant }) => variants[$variant]}
+  ${({ $size }) => buttonSizing[$size]}
+  ${({ $variant }) => buttonVariants[$variant]}
 
   &:focus-visible {
     outline: 3px solid ${colors.focus};
