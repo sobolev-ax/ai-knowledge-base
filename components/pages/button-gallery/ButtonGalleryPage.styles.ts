@@ -35,14 +35,14 @@ export const BackLink = styled(Link)`
   }
 
   [data-theme="dark"] & {
-    color: #b2b9ae;
+    color: #cbd5e1;
 
     &:hover {
-      color: #edf0e9;
+      color: #f8fafc;
     }
 
     &:focus-visible {
-      outline-color: #edf0e9;
+      outline-color: #f8fafc;
     }
   }
 `;
@@ -65,7 +65,7 @@ export const GalleryEyebrow = styled.p`
   text-transform: uppercase;
 
   [data-theme="dark"] & {
-    color: #a9b2a5;
+    color: #94a3b8;
   }
 `;
 
@@ -87,7 +87,7 @@ export const GalleryDescription = styled.p`
   line-height: ${lineHeights.body};
 
   [data-theme="dark"] & {
-    color: #b2b9ae;
+    color: #cbd5e1;
   }
 `;
 
@@ -112,7 +112,7 @@ export const DesignCard = styled.article`
   align-items: flex-start;
   justify-content: space-between;
   padding: 1.5rem;
-  border: 1px solid #e7e5dc;
+  border: 1px solid #cbd5e1;
   border-radius: 1rem;
   background: ${colors.surface};
 
@@ -121,8 +121,8 @@ export const DesignCard = styled.article`
   }
 
   [data-theme="dark"] & {
-    border-color: #41483f;
-    background: #222722;
+    border-color: #334155;
+    background: #1f2937;
   }
 `;
 
@@ -140,7 +140,7 @@ export const DesignDescription = styled.p`
   line-height: ${lineHeights.body};
 
   [data-theme="dark"] & {
-    color: #a9b2a5;
+    color: #94a3b8;
   }
 `;
 
@@ -174,7 +174,7 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
         return css`
           background: ${colors.primary};
           color: ${colors.onPrimary};
-          box-shadow: 0 8px 20px rgb(38 61 50 / 18%);
+          box-shadow: 0 8px 20px rgb(35 65 107 / 18%);
 
           &:hover {
             transform: translateY(-2px);
@@ -194,11 +194,11 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
         `;
       case "soft":
         return css`
-          background: #e7efe7;
+          background: #e8f1fc;
           color: ${colors.primary};
 
           &:hover {
-            background: #d9e7da;
+            background: #d7e7fa;
           }
         `;
       case "dark":
@@ -208,7 +208,7 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
           color: ${colors.onPrimary};
 
           &:hover {
-            background: #3b4039;
+            background: #334155;
           }
         `;
       case "text":
@@ -216,22 +216,22 @@ export const DesignButton = styled.button<{ $variant: DesignVariant }>`
           background: transparent;
           color: ${colors.primary};
           text-decoration: underline;
-          text-decoration-color: #9aaa9b;
+          text-decoration-color: #7c9bc2;
           text-decoration-thickness: 2px;
           text-underline-offset: 4px;
 
           &:hover {
-            background: #f1f4ef;
+            background: #f1f5f9;
           }
         `;
       case "accent":
         return css`
-          background: #e6a75b;
-          color: #29251f;
-          box-shadow: 0 6px 16px rgb(160 105 38 / 16%);
+          background: #93c5fd;
+          color: #10213a;
+          box-shadow: 0 6px 16px rgb(35 65 107 / 16%);
 
           &:hover {
-            background: #f0b96f;
+            background: #bfdbfe;
           }
         `;
     }

@@ -8,13 +8,13 @@ export const ToggleRoot = styled.button<{ $checked: boolean }>`
   padding: 0.1875rem;
   border: 1px solid
     ${({ theme, $checked }) => {
-      if (theme.isDark) return $checked ? "#56765b" : "#586358";
-      return $checked ? "#56765b" : "#c9cec7";
+      if (theme.isDark) return $checked ? "#60a5fa" : "#475569";
+      return $checked ? "#315b91" : "#cbd5e1";
     }};
   border-radius: 999px;
   background: ${({ theme, $checked }) => {
-    if (theme.isDark) return $checked ? "#56765b" : "#303830";
-    return $checked ? "#56765b" : "#f5f7f4";
+    if (theme.isDark) return $checked ? "#315b91" : "#1e293b";
+    return $checked ? "#315b91" : "#f1f5f9";
   }};
   cursor: pointer;
   transition:
@@ -22,7 +22,7 @@ export const ToggleRoot = styled.button<{ $checked: boolean }>`
     border-color 150ms ease;
 
   &:focus-visible {
-    outline: 3px solid #93c5fd;
+    outline: 3px solid #60a5fa;
     outline-offset: 3px;
   }
 
@@ -36,7 +36,7 @@ export const ToggleThumb = styled.span<{ $checked: boolean }>`
   width: 1rem;
   height: 1rem;
   border-radius: 50%;
-  background: ${({ theme }) => (theme.isDark ? "#f2f4ee" : "#ffffff")};
+  background: ${({ theme }) => (theme.isDark ? "#f8fafc" : "#ffffff")};
   box-shadow: 0 1px 3px rgb(0 0 0 / 20%);
   transform: translateX(${({ $checked }) => ($checked ? "1.25rem" : "0")});
   transition: transform 150ms ease;

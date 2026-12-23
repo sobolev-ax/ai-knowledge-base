@@ -3,8 +3,8 @@ import type { PageVariant } from "./types";
 
 export const PageRoot = styled.main<{ $variant: PageVariant }>`
   flex: 1;
-  color: #20231f;
-  background: #f7f6f2;
+  color: #1e293b;
+  background: #f5f7fa;
 
   ${({ $variant }) =>
     $variant === "home"
@@ -25,7 +25,7 @@ export const PageRoot = styled.main<{ $variant: PageVariant }>`
         `}
 
   [data-theme="dark"] & {
-    color: #edf0e9;
-    background: #151815;
+    color: #e2e8f0;
+    background: #111827;
   }
 `;

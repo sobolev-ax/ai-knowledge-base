@@ -15,7 +15,7 @@ export const LogoMark = styled.svg`
   flex: none;
   width: 2rem;
   height: 2rem;
-  color: ${({ theme }) => (theme.isDark ? "#a8c9ad" : colors.primary)};
+  color: ${({ theme }) => (theme.isDark ? "#93c5fd" : colors.primary)};
 `;
 
 export const LogoName = styled.span`

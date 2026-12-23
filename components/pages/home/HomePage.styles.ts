@@ -7,7 +7,7 @@ export const HomeLink = styled(Link)`
   font-size: ${fontSizes.small};
   font-weight: ${fontWeights.semibold};
   text-decoration: underline;
-  text-decoration-color: #e7e5dc;
+  text-decoration-color: #cbd5e1;
   text-underline-offset: 4px;
   transition: color 150ms ease;
 
@@ -22,15 +22,15 @@ export const HomeLink = styled(Link)`
   }
 
   [data-theme="dark"] & {
-    color: #b2b9ae;
-    text-decoration-color: #41483f;
+    color: #cbd5e1;
+    text-decoration-color: #334155;
 
     &:hover {
-      color: #edf0e9;
+      color: #f8fafc;
     }
 
     &:focus-visible {
-      outline-color: #edf0e9;
+      outline-color: #f8fafc;
     }
   }
 `;
