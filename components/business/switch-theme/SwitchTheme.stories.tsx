@@ -1,13 +1,10 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { Header } from "@molecules";
+import { SwitchTheme } from "@business";
 
 const meta = {
-  title: "Molecules/Header",
-  component: Header,
-  parameters: {
-    hidePageHeader: true,
-  },
-} satisfies Meta<typeof Header>;
+  title: "Molecules/SwitchTheme",
+  component: SwitchTheme,
+} satisfies Meta<typeof SwitchTheme>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;

@@ -1,4 +1,4 @@
-import { Page } from "@molecules";
+import { Page } from "@business";
 import { designs } from "./constants";
 import {
   BackLink,

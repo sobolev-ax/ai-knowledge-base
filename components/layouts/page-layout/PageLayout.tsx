@@ -1,5 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
-import { Header } from "@molecules";
+import { Header } from "@business";
 import { LayoutRoot } from "./PageLayout.styles";
 import type { PageLayoutProps } from "./types";
 

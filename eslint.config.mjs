@@ -27,12 +27,12 @@ const eslintConfig = defineConfig([
         {
           patterns: [
             {
-              regex: "^@(atoms|molecules|constants|theme|tests)/",
+              regex: "^@(atoms|business|constants|theme|tests)/",
               message:
                 "Import through the public package alias, without a deep path.",
             },
             {
-              regex: "^@/components/(atoms|molecules|_libs_/constants)/",
+              regex: "^@/components/(atoms|business|_libs_/constants)/",
               message:
                 "Import components and constants through their public aliases.",
             },

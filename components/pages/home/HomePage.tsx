@@ -1,4 +1,4 @@
-import { CardHello, Page } from "@molecules";
+import { CardHello, Page } from "@business";
 import { HomeLink } from "./HomePage.styles";
 
 export function HomePage() {

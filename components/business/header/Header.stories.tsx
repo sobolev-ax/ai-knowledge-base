@@ -1,10 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { CardHello } from "@molecules";
+import { Header } from "@business";
 
 const meta = {
-  title: "Molecules/CardHello",
-  component: CardHello,
-} satisfies Meta<typeof CardHello>;
+  title: "Molecules/Header",
+  component: Header,
+  parameters: {
+    hidePageHeader: true,
+  },
+} satisfies Meta<typeof Header>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;

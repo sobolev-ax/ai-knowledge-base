@@ -2,7 +2,7 @@ import path from "node:path";
 import { defineMain } from "@storybook/nextjs-vite/node";
 
 export default defineMain({
-  stories: ["../components/{atoms,molecules}/**/*.stories.@(ts|tsx)"],
+  stories: ["../components/{atoms,business}/**/*.stories.@(ts|tsx)"],
   addons: [],
   framework: {
     name: "@storybook/nextjs-vite",
@@ -35,10 +35,10 @@ export default defineMain({
         replacement: path.resolve(process.cwd(), "components/layouts/index.ts"),
       },
       {
-        find: "@molecules",
+        find: "@business",
         replacement: path.resolve(
           process.cwd(),
-          "components/molecules/index.ts",
+          "components/business/index.ts",
         ),
       },
       {

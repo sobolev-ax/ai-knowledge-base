@@ -8,7 +8,7 @@ const projectRoot = path.resolve(
 );
 const packages = [
   { name: "atoms", root: path.join(projectRoot, "components/atoms") },
-  { name: "molecules", root: path.join(projectRoot, "components/molecules") },
+  { name: "business", root: path.join(projectRoot, "components/business") },
   {
     name: "constants",
     root: path.join(projectRoot, "components/_libs_/constants"),

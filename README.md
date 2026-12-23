@@ -24,7 +24,7 @@ npm run dev
 
 - `app/` — страницы и общие стили приложения.
 - `components/atoms/` — базовые компоненты.
-- `components/molecules/` — компоненты из нескольких атомов.
+- `components/business/` — компоненты из нескольких атомов.
 - `components/_libs_/constants/` — общие цветовые и текстовые токены.
 - `components/**/_tests_/` — тесты компонентов; снепшоты хранятся в `_snapshots_/`.
 - `tests/` — общие тестовые утилиты.
