@@ -7,7 +7,12 @@ export function CardHello() {
   return (
     <Card aria-labelledby="hello-title">
       <Title id="hello-title">Hello</Title>
-      <Button type="button" onClick={() => alert("И вам Hello")}>
+      <Button
+        type="button"
+        size="m"
+        rightIcon="arrowRight"
+        onClick={() => alert("И вам Hello")}
+      >
         Ответить
       </Button>
     </Card>

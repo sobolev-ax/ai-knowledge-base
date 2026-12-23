@@ -1,4 +1,10 @@
+export { Text } from "./text/Text";
+export type { TextColor, TextProps, TextSize } from "./text/Text";
+export { Link } from "./link/Link";
+export type { LinkDesign, LinkProps } from "./link/Link";
+export { Icon } from "./icon/Icon";
+export type { IconName, IconProps } from "./icon/Icon";
 export { Button } from "./button/Button";
-export type { ButtonProps, ButtonVariant } from "./button/Button";
+export type { ButtonProps, ButtonSize, ButtonVariant } from "./button/Button";
 export { Toggle } from "./toggle/Toggle";
 export type { ToggleProps } from "./toggle/Toggle";

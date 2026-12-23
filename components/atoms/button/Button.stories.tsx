@@ -14,6 +14,14 @@ const meta = {
       control: "select",
       options: ["primary", "secondary", "danger"],
     },
+    size: {
+      control: "select",
+      options: ["s", "m", "l"],
+    },
+    as: {
+      control: "select",
+      options: ["button", "link"],
+    },
     loading: {
       control: "boolean",
     },
@@ -47,5 +55,13 @@ export const Loading: Story = {
 export const Disabled: Story = {
   args: {
     disabled: true,
+  },
+};
+
+export const LinkButton: Story = {
+  args: {
+    as: "link",
+    href: "#example",
+    rightIcon: "arrowRight",
   },
 };

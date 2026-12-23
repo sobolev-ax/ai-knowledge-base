@@ -32,4 +32,18 @@ describe("Button behavior", () => {
     expect(button.getAttribute("aria-busy")).toBe("true");
     expect(button.querySelector('[aria-hidden="true"]')).not.toBeNull();
   });
+
+  it("renders a link button with its icon", () => {
+    render(
+      <ThemeProvider>
+        <Button as="link" href="/next" rightIcon="arrowRight">
+          Continue
+        </Button>
+      </ThemeProvider>,
+    );
+
+    const link = screen.getByRole("link", { name: "Continue" });
+    expect(link.getAttribute("href")).toBe("/next");
+    expect(link.querySelector("svg")).not.toBeNull();
+  });
 });

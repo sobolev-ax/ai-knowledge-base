@@ -5,19 +5,37 @@ exports[`CardHello > matches its markup and styles snapshot 1`] = `
   "markup": <DocumentFragment>
     <section
       aria-labelledby="hello-title"
-      class="sc-eCAnMj bwRaUB"
+      class="sc-fujAbj kFONPj"
     >
       <h1
-        class="sc-jSFhCs jCoYml"
+        class="sc-pNXED cuOURF"
         id="hello-title"
       >
         Hello
       </h1>
       <button
-        class="sc-bdnzsD ifpgKV"
+        class="sc-hKFvXS dLkJyY"
         type="button"
       >
-        Ответить
+        <span
+          class="sc-bdnzsD cNCpI"
+        >
+          Ответить
+        </span>
+        <svg
+          aria-hidden="true"
+          class="sc-dlnkXd etfFPc"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.8"
+          viewBox="0 0 24 24"
+        >
+          <path
+            d="M5 12h14m-7-7 7 7-7 7"
+          />
+        </svg>
       </button>
     </section>
   </DocumentFragment>,
@@ -27,16 +45,20 @@ code,kbd,pre,samp{font-family:var(--font-geist-mono);}/*!sc*/
 data-styled.g1[id="sc-global-exyqvY"]{content:"sc-global-exyqvY1,"}/*!sc*/
 :root{color-scheme:light;}/*!sc*/
 data-styled.g2[id="sc-global-gKPCvI"]{content:"sc-global-gKPCvI1,"}/*!sc*/
-.ifpgKV{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;min-height:2.5rem;padding:0.5rem 1rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-size:0.875rem;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;background:#263d32;color:#ffffff;}/*!sc*/
-.ifpgKV:not(:disabled):hover{background:#385746;}/*!sc*/
-.ifpgKV:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
-.ifpgKV:disabled{cursor:not-allowed;opacity:0.6;}/*!sc*/
-data-styled.g3[id="sc-bdnzsD"]{content:"ifpgKV,"}/*!sc*/
-.bwRaUB{display:grid;justify-items:start;gap:1.5rem;width:100%;max-width:32rem;padding:2rem;border:1px solid #e7e5dc;border-radius:1.5rem;background:#ffffff;box-shadow:0 1px 2px rgb(32 35 31 / 5%);}/*!sc*/
-@media (min-width: 640px){.bwRaUB{padding:3rem;}}/*!sc*/
-data-styled.g8[id="sc-eCAnMj"]{content:"bwRaUB,"}/*!sc*/
-.jCoYml{margin:0;font-size:clamp(2.5rem, 6vw, 3.75rem);font-weight:600;letter-spacing:-0.025em;line-height:1.25;}/*!sc*/
-data-styled.g9[id="sc-jSFhCs"]{content:"jCoYml,"}/*!sc*/
+.cNCpI{color:inherit;font-size:0.875rem;font-weight:500;line-height:1.25rem;}/*!sc*/
+data-styled.g3[id="sc-bdnzsD"]{content:"cNCpI,"}/*!sc*/
+.etfFPc{display:inline-block;flex:none;width:1em;height:1em;color:inherit;vertical-align:middle;}/*!sc*/
+data-styled.g5[id="sc-dlnkXd"]{content:"etfFPc,"}/*!sc*/
+.dLkJyY{display:inline-flex;align-items:center;justify-content:center;gap:0.5rem;border:1px solid transparent;border-radius:0.5rem;font:inherit;font-weight:600;line-height:1.25;cursor:pointer;transition:background-color 150ms ease,border-color 150ms ease,color 150ms ease;min-height:2.5rem;padding:0.5rem 1rem;background:#263d32;color:#ffffff;}/*!sc*/
+.dLkJyY:not(:disabled):not([aria-disabled="true"]):hover{background:#385746;}/*!sc*/
+.dLkJyY:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;}/*!sc*/
+.dLkJyY:disabled,.dLkJyY[aria-disabled="true"]{cursor:not-allowed;opacity:0.6;}/*!sc*/
+data-styled.g6[id="sc-hKFvXS"]{content:"dLkJyY,"}/*!sc*/
+.kFONPj{display:grid;justify-items:start;gap:1.5rem;width:100%;max-width:32rem;padding:2rem;border:1px solid #e7e5dc;border-radius:1.5rem;background:#ffffff;box-shadow:0 1px 2px rgb(32 35 31 / 5%);}/*!sc*/
+@media (min-width: 640px){.kFONPj{padding:3rem;}}/*!sc*/
+data-styled.g12[id="sc-fujAbj"]{content:"kFONPj,"}/*!sc*/
+.cuOURF{margin:0;font-size:clamp(2.5rem, 6vw, 3.75rem);font-weight:600;letter-spacing:-0.025em;line-height:1.25;}/*!sc*/
+data-styled.g13[id="sc-pNXED"]{content:"cuOURF,"}/*!sc*/
 </style>",
 }
 `;
