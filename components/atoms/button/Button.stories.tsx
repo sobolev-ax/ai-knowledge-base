@@ -14,13 +14,13 @@ type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
   args: { children: "Button", onClick: fn() },
-  render: () => (
+  render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
           Button
         </Text>
-        <Button onClick={fn()}>Primary</Button>
+        <Button {...args} />
         <Button variant="secondary">Secondary</Button>
         <Button variant="danger">Danger</Button>
         <Button loading>Saving</Button>

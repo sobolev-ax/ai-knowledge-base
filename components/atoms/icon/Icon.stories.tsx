@@ -20,13 +20,13 @@ type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
   args: { name: "document" },
-  render: () => (
+  render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
           Icon
         </Text>
-        <Icon name="document" />
+        <Icon {...args} />
         <Icon name="arrowLeft" />
         <Icon name="arrowRight" />
       </PageLayoutBody>

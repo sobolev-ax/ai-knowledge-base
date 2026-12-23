@@ -20,13 +20,13 @@ type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
   args: { href: "#example", children: "Link" },
-  render: () => (
+  render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
           Link
         </Text>
-        <Link href="#primary">Primary link</Link>
+        <Link {...args} />
         <Link href="#header" design="header">
           Header link
         </Link>

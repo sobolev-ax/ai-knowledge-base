@@ -19,15 +19,14 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
-  render: () => (
+  args: { children: "Text example", size: "body_1" },
+  render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
           Text
         </Text>
-        <Text as="h2" size="heading_2">
-          Heading example
-        </Text>
+        <Text {...args} />
         <Text as="p" size="body_1">
           Body text example
         </Text>

@@ -14,13 +14,13 @@ type Story = StoryObj<typeof meta>;
 
 export const Variants: Story = {
   args: { "aria-label": "Toggle", checked: false, onChange: fn() },
-  render: () => (
+  render: (args) => (
     <PageLayout>
       <PageLayoutBody>
         <Text as="h1" size="heading_1">
           Toggle
         </Text>
-        <Toggle aria-label="Toggle off" checked={false} onChange={fn()} />
+        <Toggle {...args} />
         <Toggle aria-label="Toggle on" checked onChange={fn()} />
         <Toggle
           aria-label="Toggle disabled"

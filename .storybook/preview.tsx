@@ -3,7 +3,6 @@ import { useGlobals } from "storybook/preview-api";
 import { ThemeProvider } from "@theme";
 
 export default definePreview({
-  addons: [],
   globalTypes: {
     theme: {
       description: "Глобальная тема для историй",

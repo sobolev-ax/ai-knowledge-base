@@ -3,7 +3,6 @@ import { defineMain } from "@storybook/nextjs-vite/node";
 
 export default defineMain({
   stories: ["../components/{atoms,business,layouts}/**/*.stories.@(ts|tsx)"],
-  addons: [],
   framework: {
     name: "@storybook/nextjs-vite",
     options: {},
